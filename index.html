@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ko"><head><!-- frame-runtime --><script>window.__FRAME_PREAMBLE={"v":1,"cred":"cookie","capabilities":{"artifact":"artifact._omekh2P.js","assets":"assets.Dp_iO4Sz.js","call":"call.CVoYmyGP.js","comments":"comments.pX3YpPtv.js","db":"db.BkcinTsV.js","desktop":"desktop.Dl1krkgH.js","dictation":"dictation.CVPpurMy.js","downloads":"downloads.B6FZP6_3.js","embed":"embed.vMwZNoAB.js","endpoints":"endpoints.BklHYiLS.js","files":"files.C9J360vx.js","mcp":"mcp.CeJDsg18.js","network":"network.B5UA9Su4.js","paste":"paste.40xLJMHt.js","permissions":"permissions.DhDaWJDj.js","reads":"reads.Ce13JeG7.js","room":"room.DIwoe5_k.js","sample":"sample.B6_RXSLN.js","self":"artifact._omekh2P.js","server":"server.BTcGEW8J.js","tts":"tts.qQVZyRWb.js","user":"user.CZIGrvYG.js"},"transforms":"_transforms.DkWpiO6z.js","comments":"_comments.DSkerahD.js","translate":"_translate.DmfSP0kD.js"}                                                                                                                                                                                                                                                                                                                                                                                                                                        </script><script>(function(){"use strict";function ir(t){return t==="cookie"||t==="query"||t==="ticket"?t:void 0}function sr(t){return typeof t=="number"&&Number.isSafeInteger(t)&&t>0?t:void 0}var Wn=3e5;function lr(t,e){try{const r=t("navigation")[0],o=[r.responseStart,r.redirectEnd-r.redirectStart,r.domContentLoadedEventStart,e(),r.connectEnd-r.domainLookupStart,r.requestStart>0?r.responseStart-r.requestStart:-1,r.decodedBodySize>0?r.responseEnd-r.responseStart:-1,r.domContentLoadedEventStart-r.responseEnd];for(let a=0;a<o.length;a++)if(o[a]>=0&&o[a]<=3e5)o[a]=o[a]|0;else{if(a<4)return;o.length=a<6?4:a}return o}catch{return}}var cr=["light","dark","system"];function ur(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_init;return e!==null&&typeof e=="object"}function fr(t){return t!==null&&typeof t=="object"&&t.__frame_size_poke===!0}function dr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_host_visible;return e!==null&&typeof e=="object"&&typeof e.visible=="boolean"}function pr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_theme;if(e===null||typeof e!="object")return!1;const r=e.theme;return typeof r=="string"&&cr.includes(r)}var hr=["ok","empty","snapshot_error","snapshot_timeout","unclonable","oversize","unavailable","restore_error","withheld"],mr=["TypeError","RangeError","ReferenceError","SyntaxError","DataCloneError","QuotaExceededError","AbortError","TimeoutError","SecurityError","Error","other"];function vr(t){return typeof t=="string"&&mr.includes(t)?t:"other"}var _r=Object.freeze({until:null,now:!1}),yr="__claude_hot",gr="__claude_hot_in",wr=/^__claude_hot(?:_in)?(?::|$)/,at=/^[0-9a-z]{1,32}$/,it=t=>t===void 0?yr:"__claude_hot:"+t,je=t=>t===void 0?gr:"__claude_hot_in:"+t;function Er(t,e){const r=[];for(let o=0;o<t.length;o++){const a=t.key(o);a!==null&&a!==e&&wr.test(a)&&r.push(a)}for(const o of r)t.removeItem(o)}function br(t){try{const e=JSON.parse(t)?.tab;return typeof e=="string"&&at.test(e)?e:void 0}catch{return}}function Sr(t){let e=null;try{e=V(JSON.parse(t)?.hot)}catch{return null}return e===null||typeof e.k!="string"||!at.test(e.k)?null:ge(e.g)?{k:e.k,g:e.g}:{k:e.k}}var Kn=262144,kr=5e3,kt=/^[a-z0-9._:-]{1,64}$/,Rr=["none","hot-restart","hard-reload"],Tr=["asset","doc","added","removed"],Lr=1500,Ar=/^[0-9a-f]{64}$/;function V(t){return t!==null&&typeof t=="object"?t:null}function ge(t){return typeof t=="number"&&Number.isInteger(t)&&t>=0&&t<2**31}function Rt(t){return t===void 0||typeof t=="number"&&Number.isFinite(t)}function Pr(t){return t===void 0||typeof t=="string"&&kt.test(t)}function Tt(t){const e=V(t);return e!==null&&(e.until===null||typeof e.until=="number"&&Number.isFinite(e.until))&&typeof e.now=="boolean"}function st(t){const e=V(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&Rt(e.seq)&&typeof e.handoff=="string"&&hr.includes(e.handoff)&&Pr(e.note)}function Lt(t){const e=V(t);return e!==null&&ge(e.gen)&&(e.phase==="final"||e.phase==="pending")&&(e.from===null||st(e.from))}function Mr(t){const e=V(t);return e!==null&&e.kv===1&&ge(e.gen)&&st(e.from)&&Object.hasOwn(e,"data")}function Or(t){const e=V(t);return e!==null&&e.__frame_hot_snapshot===!0&&ge(e.gen)&&typeof e.timeoutMs=="number"&&e.timeoutMs>=0&&e.timeoutMs<=6e4&&(e.handoff===void 0||typeof e.handoff=="boolean")&&(e.deadline===void 0||Tt(e.deadline))&&Rt(e.seq)&&(e.note===void 0||typeof e.note=="string")&&(e.key===void 0||typeof e.key=="string")}function Nr(t){const e=V(t);return e!==null&&e.__frame_hot_start===!0&&ge(e.gen)&&st(e.from)}function Cr(t){return typeof t=="string"&&t.length>=1&&t.length<=128}function At(t){return V(t)!==null&&!Array.isArray(t)}function Ir(t){const e=V(t);return e!==null&&e.__frame_cap_grant===!0&&typeof e.cap=="string"&&Cr(e.ver)&&(e.grant===void 0||At(e.grant))&&(e.budgets===void 0||At(e.budgets)&&Object.values(e.budgets).every(Number.isFinite))&&(e.brokerGen===void 0||ge(e.brokerGen))}function Fr(t){const e=V(t);return e!==null&&e.__frame_cap_rewired===!0&&(e.caps===void 0||Array.isArray(e.caps)&&e.caps.every(r=>typeof r=="string"))&&(e.brokerGen===void 0||ge(e.brokerGen))}function Ve(t){const e=V(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&Number.isFinite(e.seq)}function Pt(t){if(t==null||typeof t=="string")return!0;const e=V(t);return e!==null&&typeof e.doc=="string"&&typeof e.profile=="string"}function Hr(t){const e=V(t);return e!==null&&typeof e.path=="string"&&Tr.includes(e.kind)&&Pt(e.from)&&Pt(e.to)}function jr(t){return t===null?null:Object.freeze(t.filter(Hr))}function qr(t){const e=V(t);return e!==null&&e.__frame_hot_update===!0&&Number.isFinite(e.id)&&Ve(e.from)&&Ve(e.to)&&(e.changed===null||Array.isArray(e.changed))&&Rr.includes(e.required)&&Tt(e.deadline)&&typeof e.verdictTimeoutMs=="number"&&e.verdictTimeoutMs>=0&&e.verdictTimeoutMs<=6e4&&(e.preflight===void 0||typeof e.preflight=="string"&&Ar.test(e.preflight))}function Br(t){const e=V(t);return e!==null&&e.__frame_hot_readdress===!0&&Ve(e.from)&&Ve(e.to)}var ke=/^[\w.-]+\.js$/;function Dr(t,e,r){return r?"inert":typeof e=="string"&&ke.test(e)?t?[e]:"inert":t?"inert":"framed"}var Mt=Object.freeze({[Symbol("claude.hot.restart")]:!0});function Ot(t,e){let r;try{r=t??sessionStorage}catch{return null}const o=it(e?.k),a=je(e?.k);let i=null;try{i=r.getItem(o)}catch{}try{r.removeItem(o)}catch{}try{Er(r,a)}catch{}let c=null;if(i!==null&&!(e!==null&&e.g===void 0))try{const f=JSON.parse(i);Mr(f)&&(e===null||f.gen===e.g)&&(c=f)}catch{}if(c===null)try{r.removeItem(a)}catch{}return c}function Nt(){const t=/^\/_f\/([^/]{1,128})\//.exec(location.pathname);return t?t[1]:""}var Ur=/^[^/\\?#]{1,128}$/,lt=t=>Ur.test(t)&&t!=="."&&t!=="..";function Ct(t,e,r){const o=new URL(t),a="/_f/"+e+"/";if(!e||!o.pathname.startsWith(a)||!lt(r))return null;const i=o.search.slice(1).split("&").filter(c=>!/^__frame_t(?:=|$)/.test(c)).join("&");return o.origin+"/_f/"+r+"/"+o.pathname.slice(a.length)+(i?"?"+i:"")+o.hash}var Ye="{}";function qe(t){if(!t)return null;const e={ver:t.ver,handoff:t.handoff};return t.seq!==void 0&&(e.seq=t.seq),t.note!==void 0&&(e.note=t.note),e}function It(t,e){return t!==null&&t.note===void 0&&e?.note!==void 0?{...t,note:e.note}:t}function Ft(t){const e=t?.k;return e!==null&&typeof e=="object"?e:void 0}function xr(t,e,r,o=null){const a=setTimeout,i=clearTimeout,c=queueMicrotask,f=performance.now.bind(performance),y=new TextEncoder;let E=null,w=null;try{E=history,w=E.replaceState.bind(E)}catch{}const h=(...n)=>{try{console.warn(...n)}catch{}};let k=Nt(),S=null;try{S=sessionStorage}catch{}const R={storage:S,fetch:typeof fetch=="function"?fetch.bind(globalThis):null,entry:location.origin+location.pathname+location.search,ver:k,priors:[],key:o?.k};let F=o?.k;const H=typeof requestAnimationFrame=="function"?requestAnimationFrame:n=>a(()=>n(f()),16);let _=e?.data??{},ne=qe(e?.from),U=e?.gen??0,Y=e!==null,G=!1,x=!1,q=null,he=!1;const se=new AbortController;let me=null,B=null,T=null,j=!1,K=()=>{};const z=new Promise(n=>{K=n});let oe=!1,Ee=!1,ve=!1,Q,Z=null,_e=null,l=!1,v=!1,g=!1,A=!1;const W=n=>{for(const u of[it(n),je(n)])try{S?.removeItem(u)}catch{}},C=(n,u)=>{try{u!==null&&r.post(n,u)}catch{}},$=()=>g||=l&&(B===null||v),D=()=>{const n={__frame_hot:!0,ready:B!==null,accept:T!==null,demand:!0};A=!g,A&&(n.booting=!0),oe&&(n.readData=!0),ve&&(n.threw=!0),Z?.assess&&(n.preflight=!0),C(n,q)};let Pe=!1,be=!1,Se=!1,xe=0,We=!1;const Ke=()=>{Pe||!he||Se||(Pe=!0,C({__frame_reveal_hold:!0},"*"))},Me=()=>new Promise(n=>{let u,d=0;const b=O=>{if(u===void 0)u=O;else if(O!==u||++d>=8){n();return}try{H(b)}catch{n()}};try{H(b)}catch{n()}}),ie=()=>{Se||(xe=f()),Se=!0,C({__frame_reveal_ready:!0},"*")},Oe=n=>{be||(be=!0,n.then(u=>{if(u===!1)return;let d=null;try{d=Z?.settle?.()??null}catch{}return(d===null?Me():new Promise(b=>{a(b,50),Promise.resolve(d).then(b,b)}).then(Me)).then(ie)}))},et=()=>{if(We||!Se)return;We=!0;const n=()=>{try{Z?.afterReveal?.()}catch{}};n(),Me().then(()=>{n(),ie()})},Ne=(n=!1)=>{if(j||B===null||!Y||!x)return;j=!0;const u=B,d=_;c(()=>{let b;try{b=u(d)}catch(N){throw K(!1),N}let O=!1;try{O=typeof b?.then=="function"}catch{}if(!O){K(!0);return}Promise.resolve(b).then(()=>K(!0),N=>{K(!1),c(()=>{throw N})})}),Oe(n?z:r.dcl.then(()=>z))},ye=n=>typeof n=="string"&&kt.test(n)?n:void 0,Ce=n=>{const u={__frame_hot_restart:!0},d=ye(n?.note);d!==void 0&&(u.note=d),n?.required==="hard-reload"&&(u.required="hard-reload"),C(u,q)},ze=Object.freeze({get data(){return x||(Ee=!0),!Y&&!oe&&(oe=!0,x&&D()),_},get from(){return ne},get gen(){return U},signal:se.signal,snapshot(n){typeof n=="function"&&(me=n)},ready(n){typeof n!="function"||B!==null||(B=n,Ke(),D(),G&&C({__frame_hot_ready:!0,gen:U},q),Ne())},accept(n){typeof n=="function"&&(T=n,D())},restart(n){const u={note:n?.note,required:n?.required};if(x){Ce(u);return}const d=Q;Q={note:ye(d?.note)??u.note,required:d?.required==="hard-reload"||u.required==="hard-reload"?"hard-reload":void 0}}}),tt=()=>{if(_e===null||Z===null||le>=0&&!p)return;const[n,u]=_e;_e=null;try{Z.afterStart(n,u,Se?f()-xe:void 0)}catch{}},rt=(n,u,d)=>{n.then(b=>{b!==!1&&(_e=[u,d],tt())})},ce=n=>{e!==null&&Ee&&(oe=!0),_={},ne=null,U=0;try{S?.removeItem(je(o?.k))}catch{}e!==null&&!n&&Oe(r.dcl.then(()=>B!==null?z:void 0))},Ge=()=>{Oe(r.dcl.then(()=>B!==null?z:void 0)),rt(r.dcl,Ft(e),!1)};try{addEventListener("error",()=>{ve||B!==null||(ve=!0,D())})}catch{}const $e=()=>{a(()=>{!g&&$()&&A&&D()},0)};try{l=document.readyState==="complete",l||addEventListener("load",()=>{l=!0,$e()},{once:!0})}catch{l=!0}$(),z.then(()=>{v=!0,$e()});let le=-1,Ie,s,m=!0,p=!1,P,ee=null;const J=n=>{const u=ee===null;ee=m&&n[0]!=="withheld"?n:["withheld",n[1],Ye];let d=n[0];if(m&&d!=="withheld"){const O={ver:k,handoff:d};Ie!==void 0&&(O.seq=Ie),s!==void 0&&(O.note=s);try{if(S===null)throw new Error("no storage");S.setItem(it(F),'{"kv":1,"gen":'+le+',"from":'+JSON.stringify(O)+(P!==void 0?',"k":'+JSON.stringify(P):"")+',"data":'+(d==="ok"?n[2]:Ye)+"}")}catch{d="unavailable"}}else{d="withheld",W(F);try{Z?.release?.()}catch{}}const b={__frame_hot_snapshotted:!0,gen:le,handoff:d,bytes:n[1]};n[3]!==void 0&&(b.errName=n[3]),C(b,q),u&&(d==="snapshot_error"||d==="unclonable"||d==="oversize")&&h("claude.hot: snapshot",d,n[3])},X=n=>{try{return vr(n?.name)}catch{return"other"}},Fe=(n,u,d=0)=>J(u===void 0?[n,d,Ye]:[n,d,Ye,X(u)]),In=n=>{if(n.gen<=le)return;const u=le>=0;if(le=n.gen,Ie=n.seq,s=ye(n.note),typeof n.key=="string"&&at.test(n.key)&&n.key!==F&&(W(F),F=n.key),m&&=n.handoff!==!1,u){ee!==null?J(ee):p&&C({__frame_hot_held:!0,gen:le},q);return}se.abort();const d=Object.freeze({handoff:m,timeoutMs:n.timeoutMs,deadline:n.deadline??_r}),b=me,O=()=>{if(m)try{P=Z?.capture()}catch{}if(b===null){Fe("empty");return}let M=!1;const te=a(()=>{M||(M=!0,Fe("snapshot_timeout"))},Math.max(0,d.timeoutMs));Promise.resolve().then(()=>b(d)).then(He=>{if(M)return;M=!0,i(te);let ue;try{ue=JSON.stringify(He)}catch(Et){Fe("unclonable",Et);return}if(typeof ue!="string"){Fe("unclonable");return}let fe=ue.length;try{fe=y.encode(ue).length}catch{}if(fe>262144){Fe("oversize",void 0,fe);return}J(["ok",fe,ue])},He=>{M||(M=!0,i(te),Fe("snapshot_error",He))})};let N=null;try{N=Z?.holdForIme()??null}catch{}if(N===null)O();else{p=!0,C({__frame_hot_held:!0,gen:le},q);const M=()=>{p=!1,O()};N.then(M,M)}},Fn=n=>{if(!G||Y||B===null||n.gen!==U)return;let u=null;try{u=Ot(S,o&&{k:o.k,g:n.gen})}catch{}if(u!==null&&u.gen!==n.gen){u=null;try{S?.removeItem(je(o?.k))}catch{}}_=u?.data??{},ne=It(qe(u?.from??n.from),qe(n.from)),u!==null&&(U=u.gen),Y=!0,G=!1,rt(z,Ft(u),!0),Ne(!0)},rr=n=>{const u=k,d=R.entry;let b="",O,N=null;try{if(b=location.href,O=E.state,N=Ct(b,u,n),N!==null)if(w(O,"",N),location.pathname.startsWith("/_f/"+n+"/"))N=location.href;else return{failed:"navigate event canceled"}}catch(M){return{failed:X(M)}}k=R.ver=n,R.priors.push(u)>8&&R.priors.splice(1,1);try{R.entry=Ct(d,u,n)??d}catch{}return[N,u,d,b,O]},Hn=({from:n,to:u})=>{let d,b;if(!lt(u.ver))d="adopt_failed",b="not a version path segment";else if(u.ver===k)d="adopted";else if(!k||n.ver!==k)d="stale";else{const N=rr(u.ver);"failed"in N?(d="adopt_failed",b=N.failed):d=N[0]===null?"adopt_skipped":"adopted"}b!==void 0&&h(`claude.hot: could not move this page's URL to its new version folder /_f/${u.ver}/ (${b})`);const O={__frame_hot_readdressed:!0,to:u.ver,at:k,outcome:d};C(O,q)};let nt=0;const jn=n=>{const u=T;if(u===null||n.id<=nt)return;nt=n.id;const d=Z?.assess;if(n.preflight===void 0||d===void 0){nr(n,u);return}let b=!1;const O=te=>{b||(b=!0,i(M),n.id===nt&&nr(n,u,te))},N=()=>O(d.timeout(n)),M=a(N,Lr+100);d.run(n,window).then(O,N)},nr=(n,u,d)=>{let b,O=!1,N=!1,M,te,He=null;const ue=I=>{if(N)return!1;if(M!==void 0&&M!==I)return h(`claude.hot: u.${I}() ignored - u.${M}() was called first`),!1;const de=M===void 0;return M=I,de},fe=I=>{M="restart",h(`claude.hot: ${I} - restarting`)},Et=()=>{if(!ue("adopt")||n.id!==nt)return;const I=n.to.ver;if(ot.required!=="none"){fe(`u.adopt() needs required 'none', it is '${ot.required}'`);return}if(!lt(I)){fe("u.adopt() cannot address this version");return}if(!k||I===k)return;const de=rr(I);if("failed"in de){te="adopt_failed",fe(`adopt_failed ${de.failed}; URL not changed`);return}const[ae,St,Dn,ar,Un]=de;ae===null?(te="adopt_skipped",h(`claude.hot: adopt_skipped - page already left /_f/${St}/; URL not changed, update still applied`)):te="adopted",He=()=>{if(k===I){if(ae!==null)try{if(location.href!==ae)h("claude.hot: adopt_revert_skipped - update not applied; URL left where the page navigated");else{if(w(Un,"",ar),location.href!==ar){h("claude.hot: adopt_revert_failed navigate event canceled - URL still at the new version");return}te="adopt_reverted",h("claude.hot: adopt_reverted - adopt() was called but the handler threw; URL restored")}}catch(xn){h(`claude.hot: adopt_revert_failed ${X(xn)} - URL still at the new version`);return}k=R.ver=St,R.entry=Dn,R.priors[R.priors.length-1]===St&&R.priors.pop(),ae===null&&(te=void 0)}}},ot=Object.freeze({from:{ver:n.from.ver,seq:n.from.seq},to:{ver:n.to.ver,seq:n.to.seq},changed:jr(n.changed),required:n.required,deadline:n.deadline,adopt:Et,defer(){return ue("defer")&&ot.deadline.now&&fe("u.defer() past the deadline"),Mt},restart(I){return ue("restart"),M==="restart"&&!N&&(b??=ye(I?.note),O||=I?.required==="hard-reload"),Mt},...d?.update}),qn=(I,de)=>{N=!0,I==="threw"?(He?.(),b??=X(de).toLowerCase()):M===void 0&&h(I==="timeout"?"claude.hot: accept handler did not answer in time - restarting":"claude.hot: accept handler settled without defer/restart/adopt - restarting");const ae={__frame_hot_verdict:!0,id:n.id};ae.verdict=I==="threw"||M===void 0||M==="restart"?"restart":M==="adopt"?"applied":"deferred",ae.verdict==="restart"&&(O&&(ae.required="hard-reload"),b!==void 0&&(ae.note=b)),te!==void 0&&(ae.verdict==="applied"||te!=="adopted")&&(ae.adopt=te),C(Object.assign(ae,d?.verdict),q)};let or=!1;const bt=(I,de)=>or?!1:(or=!0,i(Bn),qn(I,de),!0),Bn=a(()=>bt("timeout"),n.verdictTimeoutMs);Promise.resolve().then(()=>u(ot)).then(()=>bt("settled"),I=>{!bt("threw",I)&&M==="adopt"&&Ce({note:X(I).toLowerCase()}),h("claude.hot: accept",X(I))})};try{t.hot===void 0&&Object.defineProperty(t,"hot",{value:ze,writable:!1,configurable:!1,enumerable:!1})}catch{}return{hot:ze,boot:R,afterConnect(){he=!0,(e!==null||B!==null)&&Ke()},onInit(n,u){q=u,x=!0;const d=Lt(n)?n:null;d?.phase==="final"&&e!==null&&e.gen===d.gen?(Y=!0,ne=It(ne,qe(d.from)),Ge()):(G=d?.phase==="pending",ce(G),Y=!G,U=d?.gen??0,ne=qe(d?.from)),D(),A&&a(()=>{g||(g=!0,D())},kr),G&&B!==null&&C({__frame_hot_ready:!0,gen:U},u),Q!==void 0&&(Ce(Q),Q=void 0),Ne()},onNoInit(){x=!0,ce(!1),Y=!0,Ne()},onShell(n){return n?.__frame_revealed===!0?(et(),!1):Or(n)?(In(n),!0):Nr(n)?(Fn(n),!0):qr(n)?(jn(n),!0):Br(n)?(Hn(n),!0):!1},attachExtras(n){Z=n,tt(),n.assess&&D()},inSlot:()=>je(F)}}var Wr=256;function ct(t,e,r){for(const o of t)r(o)&&t.delete(o);t.size>=Wr&&!t.has(e)&&t.delete(t.values().next().value),t.add(e)}function Re(t,e,r,o){try{const a=t[e];if(typeof a!="function")return;t[e]=function(...i){const c=i[0];if(o){let y;try{y=o(this,i)}catch{}if(y!==void 0)return y}const f=a.apply(this,i);try{r?.(this)}catch{}return f===i[0]?c:f}}catch{}}var Kr=()=>{},ut;function zr(){if(ut)return ut;const t={media:new Set,contexts:new Set,outlets:new WeakMap,wakeLocks:new Set,gate:null,refuse:null,onStart:null,onStop:null};ut=t;const e=c=>t.gate?.(c),r=c=>{t.onStop?.(c)},o=window.HTMLMediaElement?.prototype;o&&(Re(o,"play",c=>{ct(t.media,c,f=>f.paused),t.onStart?.(c)},e),Re(o,"pause",r));const a=window.AudioContext,i=window.AudioNode?.prototype;if(a&&i){const{connect:c}=i,{createGain:f}=a.prototype,y=(E,w)=>{const h=E.context,k=w[0];if(h instanceof a&&k instanceof AudioDestinationNode&&k.context===h){let S=t.outlets.get(h);S||(S=f.call(h),c.call(S,k),t.outlets.set(h,S)),w[0]=S}};Re(i,"connect",E=>{const w=E.context;w instanceof a&&(ct(t.contexts,w,h=>h.state==="closed"),t.onStart?.(w))},y),Re(i,"disconnect",void 0,y),Re(a.prototype,"resume",void 0,e),Re(a.prototype,"suspend",r)}try{const c=window.WakeLock?.prototype,f=c?.request;c&&typeof f=="function"&&(c.request=function(...y){if(t.refuse)return t.refuse();const E=f.apply(this,y);return Promise.resolve(E).then(w=>{ct(t.wakeLocks,w,h=>h.released),t.onStart?.(w)},Kr),E})}catch{}return t}function Gr(t){let e=window;for(let r=0;e.parent&&e.parent!==e&&r<8;r++)if(e=e.parent,t(e))return!0;return!1}function $r(){let t=null;const e=()=>t??parent,r=o=>t?o===t:Gr(a=>a===o);return{post(o,a){if(t){e().postMessage(o,a);return}let i=parent;for(let c=0;c<8&&(i.postMessage(o,a),!(!i.parent||i.parent===i));c++)i=i.parent},on(o){const a=i=>{const c=i.source;r(c)&&o(i.data,i.origin,i.isTrusted,()=>{t??=c})};return addEventListener("message",a),()=>removeEventListener("message",a)},line(o,a){const i=o.map(()=>new MessageChannel);return i.forEach(({port1:c,port2:f},y)=>{c.onmessage=E=>a(E.data);try{parent.postMessage({__frame_read_line:!0},o[y],[f])}catch{}}),c=>i.forEach(f=>f.port1.postMessage(c))},port:o=>({post(a,i){if(i?.activation){e().postMessage(a,{targetOrigin:o,includeUserActivation:!0,...i.transfer&&{transfer:i.transfer}});return}if(i?.transfer){e().postMessage(a,o,i.transfer);return}e().postMessage(a,o)},on(a,i){const c=f=>{r(f.source)&&f.origin===o&&a(f.data,f)};return addEventListener("message",c,i),()=>removeEventListener("message",c,i)}})}}function Vr(){const t={post:()=>{},on:()=>()=>{}};return{...t,line:()=>t.post,port:()=>t}}function Yr(t){const e=[],r=t(a=>{const i=a.id-1;e[i]?.(a),e[i]=void 0}),o=a=>new Promise((i,c)=>r({...a,id:e.push(({blob:f,code:y="unavailable",bytes:E})=>f?i(f):c({code:y,bytes:E,message:"read failed"}))}));return{readAsset:async(a,i)=>o({asset:typeof a=="string"?a:"",max:Number(i?.maxBytes)}),readPhoto:a=>o({photo:a})}}var Jr=500,Xr=2e4,Qr="data-token-reads",Zr="data-frame-refused-watch",en="data-frame-unsupported",tn=/(?:^|\s)stylesheet(?:\s|$)/i;function rn(t,e){let r="";if(t instanceof HTMLScriptElement?r=t.src:t instanceof HTMLLinkElement&&tn.test(t.rel)&&(r=t.href),!r)return null;try{const o=new URL(r);return o.origin===location.origin&&o.pathname.startsWith(e)?o.origin+o.pathname:null}catch{return null}}function nn(t,e,r){if(!t||e!=="query")return;const o="/_f/"+t+"/";document.documentElement.setAttribute(Zr,"");const a=location.href,i=fetch,c=setTimeout,f={method:"HEAD",cache:"no-store",credentials:"same-origin"},y=R=>R.ok||R.status===304;let E=!1,w=!1;const h=()=>removeEventListener("error",S,!0),k=async R=>{const F=await i(R,f);if(y(F))w=!0;else if(F.status===403){const H=await i(a,f);if(y(H)){const _=(await i(R,f)).status;_===403?(w=!0,document.documentElement.setAttribute(en,""),r()):_<500&&(w=!0)}else H.status>=400&&H.status<500&&(w=!0)}},S=R=>{if(w||E)return;if(document.documentElement.hasAttribute(Qr)){w=!0,h();return}const F=rn(R.target,o);F&&(E=!0,c(()=>{k(F).catch(()=>{}).finally(()=>{E=!1,w&&h()})},Jr))};addEventListener("error",S,!0),addEventListener("load",h,{once:!0}),c(h,Xr)}var Ht="__frame_scroll",jt="__frame_scroll_framed",on=150,an=310,sn=160,ln=3e4,qt="p,h1,h2,h3,h4,h5,h6,li,pre,blockquote,tr,dt,dd,figcaption,summary",Bt=()=>innerWidth<=an&&innerHeight<=sn,Dt=t=>{const e=document.createTreeWalker(t,NodeFilter.SHOW_TEXT);let r="";for(;r.length<600&&e.nextNode();)r+=e.currentNode.nodeValue.slice(0,600-r.length);const o=r.replace(/\s+/g," ").trim().slice(0,120);let a=2166136261;for(let i=0;i<o.length;i++)a=Math.imul(a^o.charCodeAt(i),16777619);return o.length>11?a>>>0||1:0},Ut=t=>{for(let e=t;e&&e!==document.scrollingElement;e=e.parentElement){const r=getComputedStyle(e).position;if(r==="fixed"||r==="sticky"||e!==t&&e.scrollTop)return!1}return!0},cn=()=>{const t=[],e=[];try{for(let r=0;r<16;r++){const o=document.elementFromPoint(innerWidth/(r%2?4:2),innerHeight*(r>>1)/8+1);let a=o?.closest(qt)??o;for(;a&&!a.matches(qt)&&![...a.childNodes].some(c=>c.nodeType===3&&c.nodeValue?.trim());)a=a.parentElement;const i=a&&!e.includes(a)?Dt(a):0;i&&!t.some(c=>c[0]===i&&c[2]===a.tagName)&&Ut(a)&&(e.push(a),t.push([i,Math.round(a.getBoundingClientRect().top),a.tagName]))}}catch{}return t.sort((r,o)=>+(r[1]<0)-+(o[1]<0)),t.length?t.slice(0,3):void 0},un=t=>{try{for(const[e,r,o]of t.a??[]){const a=document.getElementsByTagName(o);let i;for(let f=0;f<a.length&&a.length<5e3;f++)Dt(a[f])===e&&(i=i===void 0||i?.contains(a[f])?a[f]:null);const c=i?.getBoundingClientRect();if(c?.height&&i.checkVisibility?.()!==!1&&Ut(i)&&isFinite(r))return Math.max(0,Math.round(scrollY+c.top-r))}}catch{}return t.y};function fn(){try{const t=location.ancestorOrigins;return t&&(origin==="null"||t[0]!==origin)?{frame:null}:{frame:frameElement??null,nested:t&&t[1]===origin}}catch{return{frame:null}}}function dn(t){const e=t===void 0?Ht:Ht+":"+t,{frame:r,nested:o}=fn(),a=r!==null,i=()=>{try{return r.inert===!0||(o??!!r?.ownerDocument.defaultView?.frameElement)}catch{return!0}};let c;const f=()=>{if(c===void 0)try{c=location.pathname.replace(/^\/_f\/[^/]{1,128}\//,"")}catch{c=null}return c};let y;try{y=/^\/_f\/[^/]+\/(.*?)(index\.html)?$/.exec(location.pathname)?.[1]||void 0}catch{}let E=0,w=!1,h=!1,k=!1,S={y:0},R=null;const F=T=>{try{if(!a){sessionStorage.setItem(e,JSON.stringify({...T,p:y}));return}const j=f();j!==null&&!i()&&sessionStorage.setItem(jt,JSON.stringify({...T,p:j}))}catch{}},H=T=>{if(clearTimeout(E),R===null)return;const j=R;R=null,F({y:j,a:T&&j>0?cn():void 0})},_=()=>{if(w){w=!1;return}h=!0,R=scrollY,clearTimeout(E),E=setTimeout(H,on,!0)};try{addEventListener("scroll",_,{passive:!0}),addEventListener("pagehide",()=>H())}catch{}let ne=!1;const U=()=>{if(a&&i())return null;const T=a?jt:e;let j;try{j=sessionStorage.getItem(T)}catch{return null}if(j===null)return null;let K;try{K=JSON.parse(j)}catch{K=null}const{y:z,a:oe,p:Ee}=K??{};if(!(typeof z=="number"&&Number.isFinite(z)&&z>=0)){try{sessionStorage.removeItem(T)}catch{}return null}if(Ee!==(a?f():y))return ne=!0,null;const ve=Q=>Array.isArray(Q)&&typeof Q[0]=="number"&&Number.isFinite(Q[1])&&typeof Q[2]=="string";return{y:z,a:Array.isArray(oe)&&oe.length<4&&oe.every(ve)?oe:void 0}};let Y=!1,G=-1;const x=T=>{try{const j=scrollY,K=un(T);scrollTo({top:K,left:0,behavior:"instant"}),S=Bt()?T:{y:K,a:T.a},k=!0,clearTimeout(E),R=null,F(S),G=scrollY,G!==j&&(w=!0);const z=K!==T.y&&document.readyState!=="complete";(G!==K||z)&&!Y&&(Y=!0,addEventListener("load",()=>{try{scrollY===G&&x(U()??S)}catch{}},{once:!0}))}catch{}},q=()=>{try{return!!location.hash}catch{return!0}};let he=!1;const se=()=>{try{if(he||!Bt())return;he=!0;const T=Date.now(),j=()=>{try{removeEventListener("resize",j)}catch{}Date.now()-T>ln||h||q()||x(U()??S)};addEventListener("resize",j)}catch{}};let me=!1,B=!1;return{short:()=>Y,saved:()=>!!U()?.y,restore(){if(me)return;if(me=!0,!a&&!innerHeight&&addEventListener("resize",()=>document.readyState==="complete"&&document.querySelector(":target")?.scrollIntoView({behavior:"instant"}),{once:!0}),U()===null&&(a||ne)){F({y:0});return}if(q()||B&&h)return;const T=U();T!==null&&(x(T),se())},promoted(){if(B||(B=!0,q()))return;const T=U();T!==null?(x(T),se()):k&&x(S)}}}var xt=37297,pn=2,hn=12e4,mn=["getProgramParameter","getProgramInfoLog","getAttribLocation","getUniformLocation","useProgram","validateProgram","detachShader"];function vn(){const t=performance.now.bind(performance),e=new WeakSet;let r=hn;for(const{prototype:o}of[WebGLRenderingContext,WebGL2RenderingContext]){const a=o,{linkProgram:i,getProgramParameter:c,getExtension:f}=a;o.linkProgram=function(y){const E=f.call(this,"KHR_parallel_shader_compile");i.call(this,y),E&&e.add(y)};for(const y of mn){const E=a[y];a[y]=function(...w){const h=w[0];if(w[1]!==xt&&e.delete(h)){const k=t()+r;let S=0;for(;t()<k;)if(t()>=S){if(c.call(this,h,xt)!==!1)break;S=t()+pn}r=k-t()}return E.apply(this,w)}}}}function _n(t,e,r,o){let a=null;try{a=window.trustedTypes?.createPolicy("frame-runtime",{createScriptURL:y=>y})??null}catch{}const i=window.Worker,c=i?.prototype,f=Object.freeze({Worker:i,workerOn:c?.addEventListener,workerPost:c?.postMessage,workerTerminate:c?.terminate,fetch:window.fetch.bind(window),preventDefault:Event.prototype.preventDefault,now:Date.now,policy:a,origins:e});r(t).then(y=>y?.bootTopLevel?y.bootTopLevel(f,o):o.settle()).catch(()=>o.settle())}var zn="modulepreload",Gn=function(t){return"/"+t},$n={},Vn=function(e){return e.pathname.endsWith(".css")},Yn=function(e,r,o){if(r in e)return e[r];const a=o();if(!a){e[r]=void 0;return}const i=a.then(()=>{e[r]=void 0},c=>{throw e[r]=void 0,c});return e[r]=i,i},yn=function(e,r,o){let a=Promise.resolve();function i(c){const f=new Event("vite:preloadError",{cancelable:!0});if(f.payload=c,window.dispatchEvent(f),!f.defaultPrevented)throw c}return a.then(c=>{for(const f of c||[])f.status==="rejected"&&i(f.reason);return e().catch(i)})},gn=window===top,Wt=Object.getOwnPropertyDescriptor(window,"claude"),Je=Dr(gn,window.__FRAME_PREAMBLE?.topLevel,Wt?.writable===!1),ft=typeof Je=="object"&&Je[0],L=ft?Vr():$r();(function(){const t=Object.defineProperty,e=globalThis,r=["RTCPeerConnection","webkitRTCPeerConnection","RTCDataChannel","RTCIceCandidate","RTCSessionDescription","RTCRtpSender","RTCRtpReceiver"];let o=0;for(let a=0;a<r.length;a++){const i=r[a];try{t(e,i,{value:void 0,writable:!1,configurable:!1})}catch{try{delete e[i]}catch{}try{t(e,i,{value:void 0,writable:!1,configurable:!0})}catch{}}typeof e[i]=="function"&&o++}if(o&&Je==="framed")try{L.post({__frame_rtc_lockdown_failed:o},"*")}catch{}})();var Kt=1e4,wn=35e3,En=2e3,dt=2e3,bn=300,Xe=Object.freeze([...window.__FRAME_PREAMBLE?.origins??["https://claude.ai","https://preview.claude.ai"]]),Sn="https://*.";function zt(t){for(const e of Xe)if(e.endsWith(":*"))try{const r=new URL(t);if(`${r.protocol}//${r.hostname}:*`===e)return!0}catch{}else if(e.startsWith(Sn)){if(kn(e.slice(10),t))return!0}else if(t===e)return!0;return!1}function kn(t,e){if(!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(t))return!1;let r;try{r=new URL(e)}catch{return!1}if(r.protocol!=="https:"||r.port!==""||r.origin!==e)return!1;const o=r.hostname;if(!o.endsWith(`.${t}`))return!1;const a=o.slice(0,o.length-t.length-1);return/^[a-z0-9-]+$/.test(a)}var Be=Object.freeze({...window.__FRAME_PREAMBLE?.capabilities}),De=window.__FRAME_PREAMBLE?.transforms,pt=window.__FRAME_PREAMBLE?.comments,ht=window.__FRAME_PREAMBLE?.translate,Te=ir(window.__FRAME_PREAMBLE?.cred),Gt=(()=>{try{const[t]=performance.getEntriesByType("navigation"),e=t?.serverTiming?.find(r=>r.name==="frame-cred-exp");return e!==void 0&&/^\d{1,15}$/.test(e.description)?sr(Number(e.description)):void 0}catch{return}})();function $t(t){return yn(()=>import("/_runtime/"+t),void 0)}var Qe=new Set,Vt=setTimeout,Rn=fetch,Tn=AbortController,Ln=800+800*Math.random(),An=3e3,Ze=null,Yt=new Map;function Pn(t,e){let r=Yt.get(t);return r||Yt.set(t,r=Mn(t,e)),r}function Mn(t,e){if(Ze?.has(t))return Promise.resolve("csp");if(navigator.onLine===!1)return Promise.resolve("offline");const r=new Tn;let o=!1;return Vt(()=>{o=!0,r.abort()},An),Rn("/_runtime/"+t,{signal:r.signal}).then(a=>(r.abort(),a.ok?/javascript/i.test(a.headers.get("content-type")??"")?e instanceof Error&&/:\d+:\d+\)?$/m.test(e.stack??"")?"eval":"served":"mime":"http"),()=>o?"timeout":Ze?.has(t)?"csp":"net")}function Le(t){if(!Ze){const e=Ze=new Set;try{document.addEventListener("securitypolicyviolation",r=>{const o=/\/_runtime\/([^/?#]+)/.exec(r.blockedURI);o&&r.disposition!=="report"&&e.add(o[1])})}catch{}}return $t(t).catch(()=>new Promise(e=>Vt(e,Ln)).then(()=>$t(t+"?r=1")).then(e=>(e!==void 0&&Qe.add(t),e)))}function Jt(t,e,r){return{contract:t.contract,changes:new Set(t.changes??[]),flags:new Set(t.flags??[]),capabilities:t.capabilities??{},capBudgets:t.capBudgets??{},brokerGen:t.brokerGen,transforms:new Map,shellOrigin:e,shell:r,mount:wt,pipe:()=>({wrap:(o,a)=>(...i)=>{try{return a(...i)}catch(c){return Promise.reject(c)}}})}}var Ae=null,re=null,we=[];function Xt(t,e,r){try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!1,enumerable:!0})}catch{try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!0,enumerable:!0})}catch{}}}var mt=!1;function Qt(t){if(t.hostBackground===!0)return 0;const e=t.hostBackgroundPaceMs;return typeof e=="number"&&e>0&&e<1/0?e:void 0}function Zt(t){const e=document.documentElement;t==="light"||t==="dark"?(e.dataset.theme=t,e.style.colorScheme=t,mt=!0):mt&&(delete e.dataset.theme,e.style.colorScheme="",mt=!1)}var pe=new Map,On=(t,e)=>Array.isArray(t)&&t.includes(e),vt=null;function _t(){let t;const e={u:new Promise(r=>{t=r}),r:r=>{e.done=!0,t(r)},done:!1,nulled:!1};return e}function Ue(t,e){t.nulled=!0,t.ver=e,t.r(null)}function yt(t,e){for(const[r,o]of pe)o.done||(e&&o.asked?e(r,o):Ue(o,t))}function er(){for(const t of pe.values())if(t.asked&&!t.done)return!0;return!1}var Nn=Object.freeze(Object.assign(Object.create(null),{call:Function.prototype.call,apply:Function.prototype.apply,bind:Function.prototype.bind})),gt=!1,wt=(t,e)=>{let r=pe.get(t);if(r?.nulled&&gt)r=_t(),pe.set(t,r);else if(!r||r.done){r?.nulled&&re&&L.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:t,phase:"install"}},re);return}const o=typeof e=="function"?Object.setPrototypeOf(e,Nn):Object.assign(Object.create(null),e);typeof o.then=="function"&&delete o.then,r.want=void 0,r.r(Object.freeze(o))};function tr(){const t=Wt?.value??{};Xt(window,"claude",t);for(const e of Object.keys(Be)){if(t[e]!==void 0){Xt(t,e,t[e]);continue}pe.set(e,_t())}if(t.use===void 0){const e=r=>{if(typeof r!="string"||!Object.hasOwn(Be,r))return Promise.resolve(null);let o=pe.get(r);return o?(vt&&(o.nulled||o.want!==void 0)&&(o=vt(r,o)),o.asked=!0,o.u):Promise.resolve(t[r]??null)};try{Object.defineProperty(t,"use",{value:e,writable:!0,configurable:!0,enumerable:!1})}catch{}}return t}function Cn(t){const e=performance.now()+bn,r=t?"__frameWait":"__frameSize";(window[r]=()=>{(t?Math.abs(innerWidth-t)>1:!innerWidth)&&performance.now()<e&&document.write(`<script src=${URL.createObjectURL(new Blob(["document.currentScript.remove();",r,"()"]))}><\/script>`)})()}if(Je==="framed"){let t;const e=De&&ke.test(De)?Le(De).catch(l=>{t={f:De,e:l}}):Promise.resolve(void 0),r=l=>{if(l.type==="auxclick"&&l.button!==1)return;const v=l.target,g=v&&v.closest?v.closest("a[href],area[href]"):null;if(!g)return;const A=g.getAttribute("href");if(!A)return;let W;try{W=new URL(A,document.baseURI)}catch{return}if((W.protocol==="http:"||W.protocol==="https:")&&W.origin!==location.origin){l.preventDefault();const C=(g.getAttribute("target")??"").toLowerCase(),$=l.type==="auxclick"||l.metaKey||l.ctrlKey||l.shiftKey||l.altKey||!["","_self","_top","_parent"].includes(C);L.post({__frame_nav:!0,url:W.href,newTab:$},"*")}};addEventListener("click",r,!0),addEventListener("auxclick",r,!0);const o={},a=l=>{l.isTrusted&&(o.pointer=!0)},i=l=>{l.isTrusted&&(o.click=!0)};addEventListener("pointermove",a,{capture:!0,passive:!0}),addEventListener("click",i,{capture:!0,passive:!0});const c={cb:null};addEventListener("keydown",l=>c.cb?.(l),!0);const f={cb:null};addEventListener("keydown",l=>f.cb?.(l));const y=zr();e.then(l=>l?.installEscapeForward?.(c,v=>{re&&L.post(v,re)})),e.then(l=>{try{l?.installFocusKeep?.()}catch{}}),e.then(l=>{try{l?.installLightDark?.()}catch{}}),e.then(l=>{if(!l?.wireNav)return;const v=L.port("*");l.wireNav(v,()=>_&&Object.hasOwn(_,"nativeNewTab")?_.nativeNewTab:void 0),removeEventListener("click",r,!0),removeEventListener("auxclick",r,!0),removeEventListener("pointermove",a,!0),removeEventListener("click",i,!0),l.wireEngagement?.(o,v,y)});let E=null;try{E=dn(br(window.name))}catch{}try{const{wide:l}=JSON.parse(window.name);l&&window.credentialless&&vn(),(l||Te!=="ticket"&&!innerWidth)&&Cn(l)}catch{}const w=document.readyState==="loading"?new Promise(l=>document.addEventListener("DOMContentLoaded",()=>l(),{once:!0})):Promise.resolve();let h="dcl",k=!1;w.then(()=>{k=!0});let S=null,R=null;try{R=Sr(window.name),S=Ot(null,R)}catch{}const F=tr();let H=null;try{H=xr(F,S,{post:(l,v)=>L.post(l,v),dcl:w},R)}catch{}e.then(l=>{try{H&&l?.installHotExtras?.(H)}catch{}});let _=null,ne=null,U=0;const Y=L.on((l,v,g,A)=>{zt(v)&&ur(l)&&(A(),_=l.__frame_init,re=v,Y(),clearTimeout(U),ne?.())});let G;if(Te==="ticket")try{const l=Yr(v=>L.line(Xe.filter(g=>!g.includes("*")),v));G=l.readPhoto,Reflect.defineProperty(F,"readAsset",{value:l.readAsset})}catch{}if(Te){const l=Gt===void 0?{__frame_cred:Te}:{__frame_cred:Te,exp:Gt};for(const v of Xe)try{v.includes("*")||L.post(l,v)}catch{}}L.post({__frame_connect:!0},"*");try{H?.afterConnect()}catch{}const x=setTimeout,q=clearTimeout,he=()=>new Promise(l=>x(l,0));let se=()=>NaN,me=()=>[];try{se=performance.now.bind(performance),me=performance.getEntriesByType.bind(performance)}catch{}let B=0,T=null;const j=()=>{try{L.post({__frame_alive:!0},"*"),T&&!_&&!k&&!er()&&se()<wn&&(T(),L.post({__frame_init_wait:!0},"*"))}catch{}B=x(j,En)},K=()=>q(B);addEventListener("load",K,{once:!0});const z=new Promise(l=>{ne=l,T=()=>{q(U),U=x(()=>{T=null,Y(),l()},Kt)},T()});j();const oe=new WeakSet;addEventListener("error",l=>{l.target&&oe.add(l.target)},!0);const Ee=l=>{we&&we.length<20&&(we[we.length]=l)};addEventListener("error",Ee),addEventListener("unhandledrejection",Ee);try{nn(Nt(),Te,()=>{e.then(l=>{try{l?.drawRefusedNotice?.()}catch{}})})}catch{}const ve=()=>{let l=[];try{l=[...document.querySelectorAll("link[rel~=stylesheet]:not([rel~=alternate])")].filter(g=>!g.sheet&&!g.disabled&&!oe.has(g)&&g.getAttribute("href")&&URL.canParse(g.href)&&(!g.media||matchMedia(g.media).matches))}catch{}let v=l.length;return v===0?Promise.resolve():new Promise(g=>{try{const A=dt-se();A>0&&(h="sheets");const W=x(g,A>0?A<dt?A:dt:0),C=()=>{--v===0&&(q(W),g())};for(const $ of l)$.addEventListener("load",C,{once:!0}),$.addEventListener("error",C,{once:!0})}catch{g()}})};w.then(()=>{try{E?.restore()}catch{}});const Q=Promise.all([z,e]).then(l=>new Promise(v=>{_?.showWhileLoading&&!E?.saved()&&l[1]?.watchFirstView?.(v)})),Z=Promise.all([z,Promise.race([w,Q]),e]).then(l=>{if(!_||!re)return;const v=Qt(_),g=_.hostOverlays===!0;if(!g&&!v)return;const A=l[2],W=D=>{try{return D?.()===!0}catch{return!1}},C={cover:W(A?.declaresCover),..._.hostSides===!0&&{sides:W(A?.declaresSides)},...A?.answerLayoutCheck&&{checks:!0},...W(A?.declaresNoJump)&&{noJump:!0}};if(g&&L.post({__frame_layout:C},re),v===void 0)return;const $=re;return he().then(ve).then(()=>{try{A?.watchBackground?.(D=>L.post({__frame_layout:{...C,background:D}},$),v)}catch{}})}),_e={cb:null};L.on((l,v)=>{if(zt(v)&&fr(l)){try{E?.promoted()}catch{}_e.seen=!0,_e.cb?.()}}),z.then(async()=>{if(!_||!re){we=void 0,yt();try{H?.onNoInit()}catch{}return}Zt(_.theme),_.hostVisible===!1&&e.then(s=>s?.applyHostVisible?.(!1,y));const l=s=>{s!==void 0&&e.then(m=>m?.applyHostQuiet?.(s,y))};if(l(_.hostQuiet),_.hostKeys!==void 0){const s=re,m=_.hostKeys;e.then(p=>p?.installHostKeyForward?.(f,m,P=>L.post(P,s),L.port(s)))}try{H?.onInit(_.hot,re)}catch{}const v=re,g=L.port(v),A=(s,m)=>L.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:s,phase:m}},v),W=(s,m,p)=>{new Promise(P=>P(Pn(m,p))).then(P=>A(s,P),()=>A(s))},C=s=>L.post({__frame_cap_recovered:{cap:s}},v);let $=_.brokerGen;const D=()=>H?.boot.ver??"",Pe=D(),be=(s,m)=>{const p=D();q(m.t),m.sent=!0,m.want=p,m.t=x(()=>{m.done||(m.sent=!1,Ue(m,p))},Kt),L.post({__frame_cap_want:!0,cap:s,ver:p},v)},Se=(s,m)=>{const p=pe.get(s.cap),P=Be[s.cap];if(!m||!p||p.done||p.want!==s.ver||!ke.test(P))return;if(q(p.t),p.want=void 0,$=s.brokerGen??$,s.ver!==D()){be(s.cap,p);return}if(!s.grant||s.cap==="network"){Ue(p,s.ver);return}const ee=Ae,J=Ae={...ee,capabilities:{...ee.capabilities,[s.cap]:s.grant},capBudgets:{...ee.capBudgets,[s.cap]:{...ee.capBudgets[s.cap],...s.budgets}}};Le(P).then(X=>{Qe.has(P)&&C(s.cap),J.brokerGen=$,gt=!0;try{X?.install?.(J)}catch{A(s.cap,"install")}finally{gt=!1}},X=>W(s.cap,P,X)).then(()=>{p.done||Ue(p,s.ver)})};let xe=!1,We=!1;L.on((s,m,p)=>{if(m!==v)return;try{if(H?.onShell(s))return}catch{}if(pr(s)&&Zt(s.__frame_theme.theme),Ir(s)&&Se(s,p),p&&Fr(s)&&($=s.brokerGen??$),dr(s)){const J=s.__frame_host_visible.visible;e.then(X=>X?.applyHostVisible?.(J,y))}p&&l(s?.__frame_host_quiet),s?.__frame_native_new_tab_off&&delete _?.nativeNewTab,s?.__frame_layout_check&&e.then(J=>J?.answerLayoutCheck?.(s,X=>L.post({__frame_layout_verdict:X},v)));const P=s?.__fc_mode;P&&typeof P=="object"&&!xe&&pt&&ke.test(pt)&&(xe=!0,Le(pt).then(J=>J.install?.(v,P.on===!0,g)).catch(()=>{}));const ee=s?.__ft_cmd;ee&&typeof ee=="object"&&!We&&ht&&ke.test(ht)&&(We=!0,Le(ht).then(J=>J.install?.(v,ee,g)).catch(()=>{}))});const Ke=Object.keys(_.capabilities??{}),Me=Ke.filter(s=>Object.hasOwn(Be,s)).map(s=>[s,Be[s]]).filter(s=>typeof s[1]=="string"&&ke.test(s[1])),ie=v;let Oe=!1,et=()=>{};const Ne=new Promise(s=>{et=()=>{Oe=!0,s()}}),ye=()=>(Oe||(h="caps"),Ne),Ce=S!==null||Lt(_.hot)||_.hostVisible===!1||_.hostOverlays===!0;k&&(h="init");const ze=Qt(_)!==void 0;Q.then(()=>Z).then(()=>k||L.post({__frame_first_view:!0},ie));const tt=w.then(()=>(ze&&ye(),ze?Z:void 0)).then(()=>Ce?ye():he()).then(ve).then(()=>{let s=!0;try{s=Ce||er()}catch{}return s?ye():void 0}).then(()=>{K();const s=lr(me,se);let m=!1;try{m=!E?.short()&&!location.hash&&!document.querySelector("iframe,video,object,embed")&&![...document.querySelectorAll("script")].some(p=>p.src&&p.async)&&[...document.querySelectorAll("img")].every(p=>p.complete)}catch{}L.post(s?{__frame_ready:!0,nav:s,gate:h,steady:m}:{__frame_ready:!0,gate:h,steady:m},ie),e.then(p=>{p?.installSizeReporter?.(ie,_e,g),p?.installPaintReporter?.(g),p?.installDrawnReporter?.(g,_?.drawnAtRest===!0)}),e.then(p=>{try{p?.installTabStop?.(P=>L.post(P,ie))}catch{}})}),rt=await Promise.allSettled(Me.map(([,s])=>Le(s))),ce=await e;if(ce?.buildBoot||(t?W("_transforms",t.f,t.e):A("_transforms")),ce?.buildBoot)try{Ae=ce.buildBoot(_,ce.TRANSFORMS??{},{shellOrigin:ie,mount:wt,shell:g,kept:we},s=>L.post({__frame_cap_telemetry:s},ie))}catch{A("_transforms","install"),Ae=Jt(_,ie,g)}else Ae=Jt(_,ie,g);we=void 0,ce?.buildBoot&&Qe.has(De??"")&&C("_transforms");const Ge=Ae;Ge.brokerGen=$;try{G&&(Ge.readPhoto=G)}catch{}try{ce?.installAnchorMirror?.(g)}catch{}rt.forEach((s,m)=>{const[p,P]=Me[m];if(s.status!=="fulfilled"){W(p,P,s.reason);return}Qe.has(P)&&C(p);try{s.value?.install?.(Ge)}catch{A(p,"install")}});const $e=_.capWants===!0,le=_.usable,Ie=s=>!!D()&&On(le,s)&&!Ke.includes(s);$e&&(vt=(s,m)=>{const p=D();if(!p)return m;if(!m.nulled)return m.want!==p&&be(s,m),m;if(p===m.ver&&(m.sent||!Ie(s)))return m;const P=_t();return pe.set(s,P),be(s,P),P}),yt(Pe,$e?(s,m)=>D()!==Pe||Ie(s)?be(s,m):Ue(m,Pe):void 0),et(),await tt})}else ft&&(tr(),_n(ft,Xe,Le,{settle:yt,mount:wt}))})();</script><!-- /frame-runtime -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>영은쌤의 말랑말랑 국어 교실</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&amp;family=Jua&amp;family=Noto+Sans+KR:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script crossorigin="" src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script crossorigin="" src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<!-- 공유 저장 시 현재 수업 데이터가 이 자리에 담깁니다 -->
+<script id="embedded-data" type="application/json">{"version":1,"savedAt":1796358933984,"semesters":{"1":{"units":[{"id":"8kuog4hddup","title":"문학의 눈으로 세상을 보다","works":"엄마 걱정 · 동백꽃","sections":{"s1":[{"id":"0980lbtddup","type":"text","title":"기다림의 기억 떠올리기","desc":"어릴 적 누군가를 오래 기다려 본 경험을 떠올리고 짝과 이야기해 봅시다.","url":"","body":"🏠 집에 혼자 남아 누군가를 기다렸던 때가 있나요?\n• 그때 들리던 소리, 보이던 풍경은?\n• 그때의 마음을 한 단어로 표현한다면?\n\n오늘 만날 두 작품\n① 기형도의 시 「[[엄마 걱정]]」\n② 김유정의 소설 「[[동백꽃]]」","pdf":null},{"id":"uo8pt3pddup","type":"video","title":"동기 유발 영상","desc":"교사 편집 모드에서 수업에 사용할 영상 링크(유튜브 등)를 등록하세요.","url":"","body":"","pdf":null},{"id":"abu1654ddup","type":"link","title":"나의 어린 시절 공유하기","desc":"패들렛에 나의 어린 시절 기억을 한 줄로 남겨 봅시다.","url":"https://padlet.com/","body":"","pdf":null}],"s2":[{"id":"ys0lpv4ddup","type":"text","title":"시의 화자와 심상","desc":"시 속에서 말하는 이와 감각적 표현을 알아봅시다.","url":"","body":"■ 시적 화자: 시 속에서 말하는 이\n   → 「엄마 걱정」은 어른이 된 '나'가 [[어린 시절]]을 회상하는 시\n■ 심상(이미지): 감각적 경험을 마음속에 떠올리게 하는 것\n   → \"배춧잎 같은 발소리\": 청각을 [[시각]]화한 표현\n■ 직유법: '~같이', '~처럼'으로 직접 빗대어 표현\n   → \"[[찬밥]]처럼 방에 담겨\"","pdf":null},{"id":"fgkkuzvddup","type":"text","title":"소설의 시점과 해학","desc":"누가, 어떤 위치에서 이야기를 전하는지 살펴봅시다.","url":"","body":"■ 시점: 서술자가 이야기를 전달하는 위치와 태도\n   • 1인칭 주인공 시점 – '나'가 나의 이야기를 함\n   • 1인칭 관찰자 시점 – '나'가 다른 인물의 이야기를 함\n■ 「동백꽃」은 [[1인칭 주인공]] 시점\n   → 순박하고 눈치 없는 '나'의 서술로 [[해학]]성이 살아남\n■ 갈등: '나' ↔ [[점순이]] (닭싸움으로 갈등이 깊어짐)","pdf":null},{"id":"iqxvd8tddup","type":"pdf","title":"개념 학습지 PDF","desc":"학습지 PDF를 업로드하세요. PDF 속 [[ ]] 표시 단어는 물음표 박스로 바뀝니다.","url":"","body":"","pdf":null}],"s3":[{"id":"hv5val6ddup","type":"text","title":"「엄마 걱정」 함께 읽기","desc":"시의 흐름을 따라가며 화자의 마음을 짚어 봅시다.","url":"","body":"1연: 시장에 간 엄마를 기다리는 어린 '나'의 [[외로움]]과 두려움\n   – 엄마의 고단한 삶: \"열무 삼십 단을 이고\"\n2연: 어른이 된 '나'가 유년 시절을 [[회상]]\n   – \"내 유년의 [[윗목]]\": 춥고 쓸쓸했던 어린 시절","pdf":null},{"id":"1bvp69pddup","type":"text","title":"「동백꽃」 장면 분석","desc":"인물의 말과 행동 속 숨은 마음을 찾아봅시다.","url":"","body":"• 점순이가 '나'에게 건넨 것: 갓 구운 [[감자]] 세 개\n• 점순이의 진짜 마음: '나'에 대한 [[호감]]\n• 마지막 장면의 꽃: 알싸한 향기의 [[노란]] 동백꽃\n• 구성: 현재 사건 → 과거 회상 → 현재로 돌아오는 [[역순행적]] 구성","pdf":null},{"id":"li2lwrqddup","type":"link","title":"구글 폼 · 작품 감상 남기기","desc":"두 작품 중 마음에 남은 장면을 골라 감상을 적어 봅시다.","url":"https://forms.google.com/","body":"","pdf":null}],"s4":[{"id":"mqgv9ldddup","type":"link","title":"카훗 퀴즈 대결","desc":"모둠별로 참여 코드를 입력하고 퀴즈에 도전!","url":"https://kahoot.it/","body":"","pdf":null},{"id":"4vn1ln6ddup","type":"text","title":"모둠 미션 · 시선 바꿔 쓰기","desc":"역할을 나누어 미션을 수행해 봅시다.","url":"","body":"🎯 미션 1: 감자 장면을 [[점순이]]의 시선으로 다시 써 보기\n🎯 미션 2: 「엄마 걱정」의 화자에게 위로의 한 줄 시 선물하기\n✔ 체크 포인트: 인물의 [[속마음]]이 드러나게!","pdf":null}],"s5":[{"id":"bfrbljdddup","type":"text","title":"형성평가 · 빈칸 채우기","desc":"물음표를 하나씩 열며 오늘 배운 내용을 확인해 봅시다.","url":"","body":"1. 「엄마 걱정」의 화자는 어른이 되어 [[어린 시절]]을 회상한다.\n2. \"배춧잎 같은 발소리\"는 청각을 [[시각]]화한 표현이다.\n3. 「동백꽃」은 순박한 '나'가 서술하는 [[1인칭 주인공]] 시점으로 [[해학]]성이 드러난다.\n4. 문학 작품을 읽으면 세상을 [[새로운]] 눈으로 바라볼 수 있다.","pdf":null},{"id":"hr2uhmkddup","type":"link","title":"출구 카드 (패들렛)","desc":"오늘 수업에서 새롭게 알게 된 점을 한 줄로 남겨요.","url":"https://padlet.com/","body":"","pdf":null}]}},{"id":"kh9e96kddup","title":"2단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}},{"id":"prt0mc5ddup","title":"3단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}},{"id":"qxqqf5xddup","title":"4단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}}]},"2":{"units":[{"id":"xjbgvv1ddup","title":"1단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}},{"id":"pwbki5dddup","title":"2단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}},{"id":"7xpi4nmddup","title":"3단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}},{"id":"xakegxdddup","title":"4단원 제목을 입력하세요","works":"교사 편집 모드에서 제재 입력","sections":{"s1":[],"s2":[],"s3":[],"s4":[],"s5":[]}}]}}}</script>
+
+<style data-keep="true">
+  :root{ --ink:#1B4332; --paper:#E8F5E2; --lime:#B7E4A0; --lime2:#95D5B2; --mint:#74C69D; --cream:#FFFDF3; --yellow:#FFE66D; --pink:#FFB4A2; }
+  html,body{ margin:0; }
+  body{
+    font-family:'Gowun Dodum','Noto Sans KR',sans-serif; color:var(--ink);
+    background-color:var(--paper);
+    background-image:
+      linear-gradient(rgba(27,67,50,.09) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(27,67,50,.09) 1px, transparent 1px);
+    background-size:26px 26px; min-height:100vh; word-break:keep-all;
+  }
+  .font-noto, .font-round{ font-family:'Jua','Gowun Dodum',sans-serif; font-weight:400!important; letter-spacing:.01em; }
+  h1,h2,h3,h4{ font-family:'Jua','Gowun Dodum',sans-serif; font-weight:400; }
+  .title-mark{ position:relative; display:inline-block; z-index:0; }
+  .title-mark::after{ content:''; position:absolute; left:-4%; right:-4%; bottom:.08em; height:.38em; background:#B7E4A0; border-radius:999px; z-index:-1; }
+  .num-dot{ display:inline-flex; align-items:center; justify-content:center; width:1.7em; height:1.7em; border-radius:999px; border:2px solid var(--ink); background:#fff; font-family:'Jua',sans-serif; }
+  .retro{ border:2.5px solid var(--ink); box-shadow:4px 4px 0 var(--ink); }
+  .retro-sm{ border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink); }
+  .retro-btn{ border:2.5px solid var(--ink); box-shadow:4px 4px 0 var(--ink); transition:transform .12s, box-shadow .12s, background-color .15s; cursor:pointer; }
+  .retro-btn:hover{ transform:translate(-1px,-1px); box-shadow:5px 5px 0 var(--ink); }
+  .retro-btn:active{ transform:translate(3px,3px); box-shadow:1px 1px 0 var(--ink); }
+  .retro-btn-sm{ border:2px solid var(--ink); box-shadow:2px 2px 0 var(--ink); transition:transform .1s, box-shadow .1s; cursor:pointer; }
+  .retro-btn-sm:hover{ transform:translate(-1px,-1px); box-shadow:3px 3px 0 var(--ink); }
+  .retro-btn-sm:active{ transform:translate(2px,2px); box-shadow:0 0 0 var(--ink); }
+  .retro-btn-sm:disabled{ opacity:.35; cursor:not-allowed; transform:none; box-shadow:2px 2px 0 var(--ink); }
+
+  /* 물음표 박스 */
+  .qbox{ display:inline-flex; align-items:center; justify-content:center; vertical-align:baseline;
+    margin:0 .15em; padding:.02em .55em; border:2px solid var(--ink); border-radius:.5em;
+    background:var(--lime); box-shadow:2px 2px 0 var(--ink); font-weight:700; cursor:pointer;
+    transition:transform .12s, background-color .2s, box-shadow .12s; line-height:1.5; font-family:'Jua','Gowun Dodum',sans-serif; font-weight:400; }
+  .qbox:hover{ transform:translate(-1px,-1px) rotate(-1deg); box-shadow:3px 3px 0 var(--ink); }
+  .qbox.hidden-word{ color:var(--ink); }
+  .qbox.revealed{ background:var(--yellow); animation:pop .28s ease; }
+  @keyframes pop{ 0%{transform:scale(.85)} 60%{transform:scale(1.08)} 100%{transform:scale(1)} }
+
+  /* 스프링 노트 */
+  .spring-hole{ width:22px; height:22px; border-radius:50%; background:var(--paper); border:2.5px solid var(--ink); box-shadow:inset 2px 2px 0 rgba(27,67,50,.25); position:relative; }
+  .spring-hole::before{ content:''; position:absolute; left:50%; top:-26px; width:10px; height:36px; margin-left:-5px;
+    border:3px solid #52796F; border-bottom:none; border-radius:8px 8px 0 0; background:transparent; }
+
+  .sticker{ filter:drop-shadow(3px 3px 0 rgba(27,67,50,.85)); animation:wobble 4s ease-in-out infinite; }
+  .sticker.d2{ animation-delay:-1s } .sticker.d3{ animation-delay:-2s } .sticker.d4{ animation-delay:-3s }
+  @keyframes wobble{ 0%,100%{ transform:rotate(-4deg) translateY(0) } 50%{ transform:rotate(4deg) translateY(-6px) } }
+
+  .fade-in{ animation:fade .22s ease; }
+  @keyframes fade{ from{ opacity:0; transform:translateY(8px) } to{ opacity:1; transform:none } }
+  .modal-bg{ background:rgba(27,67,50,.6); backdrop-filter:blur(2px); }
+  .tab-active{ background:var(--ink)!important; color:#fff!important; }
+  .clamp-body{ max-height:9.5rem; overflow:hidden; position:relative; }
+  .clamp-body::after{ content:''; position:absolute; left:0; right:0; bottom:0; height:2.2rem; background:linear-gradient(transparent, var(--cream)); pointer-events:none; }
+  .scroll-thin::-webkit-scrollbar{ width:10px; height:10px }
+  .scroll-thin::-webkit-scrollbar-thumb{ background:var(--mint); border:2px solid var(--ink); border-radius:8px }
+  .lined{ background-image:repeating-linear-gradient(transparent, transparent 2.35em, rgba(27,67,50,.12) 2.35em, rgba(27,67,50,.12) calc(2.35em + 1px)); }
+  .washi{ position:absolute; top:-12px; left:50%; width:90px; height:24px; margin-left:-45px; background:rgba(255,230,109,.85); border:1.5px dashed rgba(27,67,50,.5); transform:rotate(-3deg); }
+  #boot{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; font-size:1.2rem; }
+</style>
+</head>
+<body>
+<div id="root"><div id="boot">📒 말랑말랑 국어 교실을 여는 중…</div></div>
+
+<script type="text/babel" data-presets="react">
+const { useState, useEffect, useMemo, useRef, useCallback } = React;
+const STORAGE_KEY = 'malang-korean-classroom-v1';
+
+/* ---------------- 공통 유틸 ---------------- */
+const uid = () => Math.random().toString(36).slice(2, 9) + Date.now().toString(36).slice(-4);
+
+function Icon({ name, size = 18, className = '', strokeWidth = 2.3 }) {
+  const lib = window.lucide && window.lucide.icons;
+  const node = lib && (lib[name] || lib.CircleHelp);
+  if (!node) return null;
+  const children = node[0] === 'svg' ? node[2] : node;
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round"
+      className={'inline-block shrink-0 ' + className} aria-hidden="true">
+      {(children || []).map(([tag, attrs], i) => React.createElement(tag, { key: i, ...attrs }))}
+    </svg>
+  );
+}
+
+// [[핵심단어]] 파싱
+function parseBlanks(text) {
+  const out = []; const re = /\[\[([\s\S]+?)\]\]/g; let last = 0, m, n = 0;
+  text = text || '';
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push({ t: 'text', v: text.slice(last, m.index) });
+    out.push({ t: 'blank', v: m[1].trim(), i: n++ });
+    last = re.lastIndex;
+  }
+  if (last < text.length) out.push({ t: 'text', v: text.slice(last) });
+  return out;
+}
+const countBlanks = (text) => parseBlanks(text).filter(s => s.t === 'blank').length;
+
+function toEmbedUrl(url) {
+  try {
+    const u = new URL(url); let id = null;
+    if (u.hostname.includes('youtu.be')) id = u.pathname.slice(1);
+    else if (u.hostname.includes('youtube.com')) {
+      if (u.pathname.startsWith('/watch')) id = u.searchParams.get('v');
+      else if (/^\/(shorts|embed|live)\//.test(u.pathname)) id = u.pathname.split('/')[2];
+    }
+    if (id) return 'https://www.youtube.com/embed/' + id;
+    if (u.hostname.includes('vimeo.com')) { const mm = u.pathname.match(/\d+/); if (mm) return 'https://player.vimeo.com/video/' + mm[0]; }
+  } catch (e) {}
+  return null;
+}
+const normalizeUrl = (u) => { u = (u || '').trim(); if (!u) return ''; return /^https?:\/\//i.test(u) ? u : 'https://' + u; };
+
+function dataUrlToBlob(dataUrl) {
+  const b64 = dataUrl.split(',')[1]; const bin = atob(b64);
+  const arr = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+  return new Blob([arr], { type: 'application/pdf' });
+}
+function dataUrlToBlobUrl(dataUrl) {
+  try { return URL.createObjectURL(dataUrlToBlob(dataUrl)); } catch (e) { return null; }
+}
+
+// 파일 저장: Claude 아티팩트 화면에서는 downloads 기능, 일반 브라우저에서는 바로 다운로드
+let downloadsNs = null;
+try { if (window.claude && typeof window.claude.use === 'function') window.claude.use('downloads').then(ns => { downloadsNs = ns; }, () => {}); } catch (e) {}
+const isFramed = () => { try { return window.self !== window.top; } catch (e) { return true; } };
+async function saveFile(filename, blob) {
+  if (downloadsNs) {
+    try { await downloadsNs.save({ filename, data: blob }); return 'ok'; }
+    catch (e) { return e && e.code === 'declined' ? 'declined' : 'blocked'; }
+  }
+  if (isFramed() && window.claude) return 'blocked';
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000);
+  return 'ok';
+}
+
+async function extractPdfText(buffer) {
+  const pdfjs = window.pdfjsLib; if (!pdfjs) return '';
+  pdfjs.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  const pdf = await pdfjs.getDocument({ data: new Uint8Array(buffer.slice(0)) }).promise;
+  let out = '';
+  for (let p = 1; p <= Math.min(pdf.numPages, 15); p++) {
+    const page = await pdf.getPage(p); const tc = await page.getTextContent();
+    out += tc.items.map(it => it.str + (it.hasEOL ? '\n' : '')).join('') + '\n';
+  }
+  return out.replace(/\n{3,}/g, '\n\n').trim();
+}
+
+/* ---------------- 수업 단계 & 기본 데이터 ---------------- */
+const SECTIONS = [
+  { key: 's1', no: 1, name: '생각열기', desc: '동기 유발 및 배경지식 활성화', icon: 'Lightbulb', color: '#FFF3B0' },
+  { key: 's2', no: 2, name: '개념 쏙쏙', desc: '핵심 국어 개념 및 이론 학습', icon: 'Sparkles', color: '#D8F3DC' },
+  { key: 's3', no: 3, name: '본문 들어가기', desc: '제재 읽기, 작품 분석 및 활동', icon: 'BookOpen', color: '#FFE5D9' },
+  { key: 's4', no: 4, name: '배움미션', desc: '모둠 활동, 퀴즈 및 참여형 과제', icon: 'Target', color: '#E2ECFF' },
+  { key: 's5', no: 5, name: '배움정리', desc: '학습 내용 요약 및 형성평가', icon: 'ClipboardCheck', color: '#F3E8FF' },
+];
+const TYPES = {
+  text: { label: '학습지', icon: 'FileText', bg: '#FFFDF3' },
+  video: { label: '영상', icon: 'Youtube', bg: '#FFE5D9' },
+  link: { label: '웹 링크', icon: 'Globe', bg: '#E2ECFF' },
+  pdf: { label: 'PDF 학습지', icon: 'FileText', bg: '#D8F3DC' },
+};
+const emptySections = () => ({ s1: [], s2: [], s3: [], s4: [], s5: [] });
+const mk = (type, title, desc, extra = {}) => ({ id: uid(), type, title, desc, url: '', body: '', pdf: null, ...extra });
+
+function defaultData() {
+  const u11 = {
+    id: uid(), title: '문학의 눈으로 세상을 보다', works: '엄마 걱정 · 동백꽃',
+    sections: {
+      s1: [
+        mk('text', '기다림의 기억 떠올리기', '어릴 적 누군가를 오래 기다려 본 경험을 떠올리고 짝과 이야기해 봅시다.', {
+          body: '🏠 집에 혼자 남아 누군가를 기다렸던 때가 있나요?\n• 그때 들리던 소리, 보이던 풍경은?\n• 그때의 마음을 한 단어로 표현한다면?\n\n오늘 만날 두 작품\n① 기형도의 시 「[[엄마 걱정]]」\n② 김유정의 소설 「[[동백꽃]]」' }),
+        mk('video', '동기 유발 영상', '교사 편집 모드에서 수업에 사용할 영상 링크(유튜브 등)를 등록하세요.'),
+        mk('link', '나의 어린 시절 공유하기', '패들렛에 나의 어린 시절 기억을 한 줄로 남겨 봅시다.', { url: 'https://padlet.com/' }),
+      ],
+      s2: [
+        mk('text', '시의 화자와 심상', '시 속에서 말하는 이와 감각적 표현을 알아봅시다.', {
+          body: '■ 시적 화자: 시 속에서 말하는 이\n   → 「엄마 걱정」은 어른이 된 \'나\'가 [[어린 시절]]을 회상하는 시\n■ 심상(이미지): 감각적 경험을 마음속에 떠올리게 하는 것\n   → "배춧잎 같은 발소리": 청각을 [[시각]]화한 표현\n■ 직유법: \'~같이\', \'~처럼\'으로 직접 빗대어 표현\n   → "[[찬밥]]처럼 방에 담겨"' }),
+        mk('text', '소설의 시점과 해학', '누가, 어떤 위치에서 이야기를 전하는지 살펴봅시다.', {
+          body: '■ 시점: 서술자가 이야기를 전달하는 위치와 태도\n   • 1인칭 주인공 시점 – \'나\'가 나의 이야기를 함\n   • 1인칭 관찰자 시점 – \'나\'가 다른 인물의 이야기를 함\n■ 「동백꽃」은 [[1인칭 주인공]] 시점\n   → 순박하고 눈치 없는 \'나\'의 서술로 [[해학]]성이 살아남\n■ 갈등: \'나\' ↔ [[점순이]] (닭싸움으로 갈등이 깊어짐)' }),
+        mk('pdf', '개념 학습지 PDF', '학습지 PDF를 업로드하세요. PDF 속 [[ ]] 표시 단어는 물음표 박스로 바뀝니다.'),
+      ],
+      s3: [
+        mk('text', '「엄마 걱정」 함께 읽기', '시의 흐름을 따라가며 화자의 마음을 짚어 봅시다.', {
+          body: '1연: 시장에 간 엄마를 기다리는 어린 \'나\'의 [[외로움]]과 두려움\n   – 엄마의 고단한 삶: "열무 삼십 단을 이고"\n2연: 어른이 된 \'나\'가 유년 시절을 [[회상]]\n   – "내 유년의 [[윗목]]": 춥고 쓸쓸했던 어린 시절' }),
+        mk('text', '「동백꽃」 장면 분석', '인물의 말과 행동 속 숨은 마음을 찾아봅시다.', {
+          body: '• 점순이가 \'나\'에게 건넨 것: 갓 구운 [[감자]] 세 개\n• 점순이의 진짜 마음: \'나\'에 대한 [[호감]]\n• 마지막 장면의 꽃: 알싸한 향기의 [[노란]] 동백꽃\n• 구성: 현재 사건 → 과거 회상 → 현재로 돌아오는 [[역순행적]] 구성' }),
+        mk('link', '구글 폼 · 작품 감상 남기기', '두 작품 중 마음에 남은 장면을 골라 감상을 적어 봅시다.', { url: 'https://forms.google.com/' }),
+      ],
+      s4: [
+        mk('link', '카훗 퀴즈 대결', '모둠별로 참여 코드를 입력하고 퀴즈에 도전!', { url: 'https://kahoot.it/' }),
+        mk('text', '모둠 미션 · 시선 바꿔 쓰기', '역할을 나누어 미션을 수행해 봅시다.', {
+          body: '🎯 미션 1: 감자 장면을 [[점순이]]의 시선으로 다시 써 보기\n🎯 미션 2: 「엄마 걱정」의 화자에게 위로의 한 줄 시 선물하기\n✔ 체크 포인트: 인물의 [[속마음]]이 드러나게!' }),
+      ],
+      s5: [
+        mk('text', '형성평가 · 빈칸 채우기', '물음표를 하나씩 열며 오늘 배운 내용을 확인해 봅시다.', {
+          body: '1. 「엄마 걱정」의 화자는 어른이 되어 [[어린 시절]]을 회상한다.\n2. "배춧잎 같은 발소리"는 청각을 [[시각]]화한 표현이다.\n3. 「동백꽃」은 순박한 \'나\'가 서술하는 [[1인칭 주인공]] 시점으로 [[해학]]성이 드러난다.\n4. 문학 작품을 읽으면 세상을 [[새로운]] 눈으로 바라볼 수 있다.' }),
+        mk('link', '출구 카드 (패들렛)', '오늘 수업에서 새롭게 알게 된 점을 한 줄로 남겨요.', { url: 'https://padlet.com/' }),
+      ],
+    },
+  };
+  const blank = (title, works) => ({ id: uid(), title, works, sections: emptySections() });
+  return {
+    version: 1, savedAt: 0,
+    semesters: {
+      '1': { units: [u11,
+        blank('2단원 제목을 입력하세요', '교사 편집 모드에서 제재 입력'),
+        blank('3단원 제목을 입력하세요', '교사 편집 모드에서 제재 입력'),
+        blank('4단원 제목을 입력하세요', '교사 편집 모드에서 제재 입력')] },
+      '2': { units: [1, 2, 3, 4].map(n => blank(n + '단원 제목을 입력하세요', '교사 편집 모드에서 제재 입력')) },
+    },
+  };
+}
+
+function sanitize(d) {
+  const base = defaultData();
+  if (!d || !d.semesters) return base;
+  ['1', '2'].forEach(s => {
+    const sem = d.semesters[s] || { units: [] };
+    const units = Array.isArray(sem.units) ? sem.units.slice(0, 4) : [];
+    while (units.length < 4) units.push(base.semesters[s].units[units.length]);
+    units.forEach(u => {
+      u.sections = { ...emptySections(), ...(u.sections || {}) };
+      (u.sections.s1 || []).forEach(it => { if (it.title === '패들렛 · 나의 기다림 경험 나누기') { it.title = '나의 어린 시절 공유하기'; it.desc = '패들렛에 나의 어린 시절 기억을 한 줄로 남겨 봅시다.'; } });
+    });
+    d.semesters[s] = { units };
+  });
+  return d;
+}
+
+function loadInitial() {
+  let embedded = null, local = null;
+  try { const el = document.getElementById('embedded-data'); const t = el && el.textContent.trim(); if (t && t !== 'null') embedded = JSON.parse(t); } catch (e) {}
+  try { local = JSON.parse(localStorage.getItem(STORAGE_KEY)); } catch (e) {}
+  if (embedded && (!local || (embedded.savedAt || 0) > (local.savedAt || 0))) return sanitize(embedded);
+  return sanitize(local || embedded || null);
+}
+
+async function exportHtml(data) {
+  const tpl = window.__APP_TEMPLATE__;
+  if (!tpl) return 'fail';
+  const doc = new DOMParser().parseFromString(tpl, 'text/html');
+  const holder = doc.getElementById('embedded-data');
+  const json = JSON.stringify({ ...data, savedAt: Date.now() }).replace(/</g, '\\u003c');
+  holder.textContent = json;
+  const html = '<!DOCTYPE html>\n' + doc.documentElement.outerHTML;
+  const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+  const d = new Date(); const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+  const r = await saveFile(`영은쌤_말랑말랑국어교실_${stamp}.html`, blob);
+  if (r === 'blocked' && navigator.clipboard) {
+    try { await navigator.clipboard.writeText(html); return 'copied'; } catch (e) {}
+  }
+  return r;
+}
+
+/* ---------------- 스티커 일러스트 (작고 납작한 레트로 스티커) ---------------- */
+const S = '#1B4332';
+const st = { stroke: S, strokeWidth: 2.4, strokeLinejoin: 'round', strokeLinecap: 'round' };
+const Face = ({ x = 24, y = 25, g = 5 }) => (
+  <g>
+    <circle cx={x - g} cy={y} r="1.6" fill={S} /><circle cx={x + g} cy={y} r="1.6" fill={S} />
+    <path d={`M${x - 2.6} ${y + 3} Q${x} ${y + 5.6} ${x + 2.6} ${y + 3}`} fill="none" {...st} strokeWidth="1.8" />
+  </g>
+);
+const STICKERS = {
+  pencil: (
+    <svg viewBox="0 0 48 48"><g transform="rotate(-35 24 24)">
+      <rect x="17" y="4" width="14" height="7" rx="3" fill="#FFAFCC" {...st} />
+      <rect x="17" y="11" width="14" height="22" fill="#FFD166" {...st} />
+      <path d="M17 33 L24 44 L31 33 Z" fill="#FFE8C2" {...st} /><path d="M22 40.5 L24 44 L26 40.5Z" fill={S} />
+      <Face x={24} y={21} g={3.4} />
+    </g></svg>
+  ),
+  clover: (
+    <svg viewBox="0 0 48 48">
+      <path d="M24 26 Q26 38 34 44" fill="none" {...st} strokeWidth="3" />
+      {[0, 90, 180, 270].map(r => <path key={r} transform={`rotate(${r} 24 24)`} d="M24 23 C17 21 14 12 20 11 C22 11 24 13 24 14 C24 13 26 11 28 11 C34 12 31 21 24 23Z" fill="#74C69D" {...st} />)}
+      <circle cx="24" cy="24" r="2.6" fill="#B7E4A0" {...st} strokeWidth="1.8" />
+    </svg>
+  ),
+  book: (
+    <svg viewBox="0 0 48 48">
+      <path d="M4 14 Q14 10 24 15 L24 40 Q14 35 4 39Z" fill="#FFFDF3" {...st} />
+      <path d="M44 14 Q34 10 24 15 L24 40 Q34 35 44 39Z" fill="#D8F3DC" {...st} />
+      <path d="M8 22 Q14 20 20 22 M8 27 Q14 25 20 27" fill="none" stroke="#95D5B2" strokeWidth="2" strokeLinecap="round" />
+      <Face x={34} y={24} g={3.4} />
+    </svg>
+  ),
+  star: (
+    <svg viewBox="0 0 48 48">
+      <path d="M24 5 L29.5 17 L42.5 18.3 L32.6 27 L35.6 40 L24 33.2 L12.4 40 L15.4 27 L5.5 18.3 L18.5 17Z" fill="#FFE66D" {...st} />
+      <Face x={24} y={24} g={3.6} />
+    </svg>
+  ),
+  bubble: (
+    <svg viewBox="0 0 48 48">
+      <path d="M8 8 H40 Q44 8 44 12 V30 Q44 34 40 34 H22 L13 42 L15 34 H8 Q4 34 4 30 V12 Q4 8 8 8Z" fill="#FFFDF3" {...st} />
+      <text x="24" y="27.5" textAnchor="middle" fontSize="15" fill={S} fontFamily="Jua, sans-serif">가나</text>
+    </svg>
+  ),
+  sprout: (
+    <svg viewBox="0 0 48 48">
+      <path d="M24 44 V24" {...st} strokeWidth="3" fill="none" />
+      <path d="M24 26 C14 27 7 20 8 12 C17 11 24 17 24 26Z" fill="#95D5B2" {...st} />
+      <path d="M24 22 C26 13 33 8 41 10 C41 19 33 24 24 22Z" fill="#B7E4A0" {...st} />
+      <path d="M14 44 H34" {...st} strokeWidth="3" />
+    </svg>
+  ),
+  flower: (
+    <svg viewBox="0 0 48 48">
+      {[0, 72, 144, 216, 288].map(r => <ellipse key={r} cx="24" cy="13" rx="7" ry="9" transform={`rotate(${r} 24 24)`} fill="#FFE66D" {...st} />)}
+      <circle cx="24" cy="24" r="6" fill="#F4A261" {...st} />
+    </svg>
+  ),
+  heart: (
+    <svg viewBox="0 0 48 48">
+      <path d="M24 41 C10 31 5 23 7 15 C9 8 18 7 24 14 C30 7 39 8 41 15 C43 23 38 31 24 41Z" fill="#FFB4A2" {...st} />
+      <path d="M14 16 Q15 13 18 13" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" />
+    </svg>
+  ),
+};
+function Sticker({ name, className = '', delay = 0, rotate = 0 }) {
+  return (
+    <div className={'sticker absolute pointer-events-none ' + className} style={{ animationDelay: `-${delay}s` }}>
+      <div style={{ transform: `rotate(${rotate}deg)` }} className="w-full h-full">{STICKERS[name]}</div>
+    </div>
+  );
+}
+
+/* ---------------- 물음표 박스 & 리치텍스트 ---------------- */
+function QBox({ word, open, onToggle, big }) {
+  return (
+    <button type="button" title={open ? '클릭하면 다시 가려져요' : '클릭하면 정답이 보여요'}
+      onClick={(e) => { e.stopPropagation(); onToggle(); }}
+      className={'qbox ' + (open ? 'revealed' : 'hidden-word')}
+      style={{ minWidth: open ? undefined : `${Math.max(2.4, Math.min(word.length, 10) * 0.95)}em`, fontSize: big ? '1em' : '0.95em' }}>
+      {open ? word : <span className="font-black">?</span>}
+    </button>
+  );
+}
+
+function RichText({ text, itemId, revealed, onToggle, big }) {
+  const segs = useMemo(() => parseBlanks(text), [text]);
+  return (
+    <div className={'whitespace-pre-wrap break-keep ' + (big ? 'leading-[2.35] lined' : 'leading-[1.95]')}>
+      {segs.map((s, k) => s.t === 'text'
+        ? <span key={k}>{s.v}</span>
+        : <QBox key={k} word={s.v} big={big} open={!!revealed[itemId + ':' + s.i]} onToggle={() => onToggle(itemId + ':' + s.i)} />)}
+    </div>
+  );
+}
+
+/* ---------------- 표지 ---------------- */
+function Cover({ onEnter }) {
+  return (
+    <div className="min-h-screen flex items-center justify-center px-[3vw] py-[4vh]" style={{ overflowX: "clip" }}>
+      <div className="relative w-[92vw] sm:w-[70vw] max-w-[1400px] fade-in">
+        {/* 스케치북 모서리에 붙은 스티커 */}
+        <Sticker name="pencil" className="w-12 h-12 md:w-16 md:h-16 -top-6 -left-4 md:-left-7 z-10" delay={0} />
+        <Sticker name="star" className="w-11 h-11 md:w-14 md:h-14 -top-5 -right-3 md:-right-6 z-10" delay={1.5} rotate={10} />
+        <Sticker name="book" className="w-12 h-12 md:w-16 md:h-16 -bottom-6 -left-3 md:-left-7 z-10" delay={2.2} />
+        <Sticker name="bubble" className="w-11 h-11 md:w-14 md:h-14 -bottom-6 -right-3 md:-right-6 z-10" delay={0.9} rotate={-6} />
+
+        <div className="relative bg-[#FFFDF3] rounded-[32px] retro overflow-hidden flex flex-col min-h-[70vh]" style={{ boxShadow: '8px 8px 0 #1B4332' }}>
+          {/* 스프링: 스케치북 가로 폭을 따라 고르게 */}
+          <div className="flex justify-evenly px-6 pt-5 pb-2 bg-[#F1F9EC] border-b-2 border-dashed border-[#95D5B2]">
+            {Array.from({ length: 16 }).map((_, i) => (
+              <div key={i} className={'spring-hole ' + (i >= 8 ? 'hidden md:block ' : '') + (i >= 12 ? 'md:hidden lg:block ' : '')} />
+            ))}
+          </div>
+
+          {/* 도화지 안쪽 작은 스티커 */}
+          <Sticker name="sprout" className="w-9 h-9 md:w-11 md:h-11 top-[16%] left-[5%] hidden sm:block" delay={1.2} rotate={-8} />
+          <Sticker name="heart" className="w-7 h-7 md:w-9 md:h-9 top-[30%] left-[11%] hidden md:block" delay={2.4} rotate={12} />
+          <Sticker name="clover" className="w-8 h-8 md:w-10 md:h-10 top-[18%] right-[7%] hidden sm:block" delay={3} rotate={10} />
+          <Sticker name="flower" className="w-8 h-8 md:w-10 md:h-10 bottom-[12%] right-[10%] hidden md:block" delay={0.6} />
+
+          <div className="flex-1 flex flex-col items-center justify-center px-6 md:px-16 py-10 text-center">
+            <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#B7E4A0] retro-sm text-sm md:text-lg font-round">
+              <Icon name="BookMarked" size={18} /> 중학교 국어 수업 아카이브
+            </span>
+            <h1 className="font-round mt-5 leading-[1.2] text-center text-[#1B4332] whitespace-nowrap" style={{ fontSize: 'clamp(1.35rem, 3.3vw, 3.6rem)' }}>
+              영은쌤의 <span className="title-mark">말랑말랑</span> 국어 교실
+            </h1>
+            <p className="mt-4 text-[#2D6A4F] text-center" style={{ fontSize: 'clamp(0.95rem, 1.2vw, 1.25rem)' }}>생각열기부터 배움정리까지, 우리 반 국어 수업을 한곳에 차곡차곡</p>
+            <div className="mt-8 w-full max-w-3xl grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-7">
+              {[['1', 'bg-[#B7E4A0]', 'Sprout', '새싹처럼 시작하는 봄 학기'], ['2', 'bg-[#FFE66D]', 'Leaf', '무르익어 가는 가을 학기']].map(([s, bg, ic, sub]) => (
+                <button key={s} onClick={() => onEnter(s)} className={'retro-btn rounded-2xl py-5 md:py-6 px-4 text-center ' + bg}>
+                  <div className="flex justify-center mb-1"><span className="w-11 h-11 rounded-full bg-white/80 border-2 border-[#1B4332] flex items-center justify-center"><Icon name={ic} size={22} /></span></div>
+                  <div className="font-round" style={{ fontSize: 'clamp(2rem, 2.8vw, 3rem)' }}>{s}학기</div>
+                  <div className="mt-1 text-sm md:text-base opacity-80">{sub}</div>
+                  <div className="mt-3 inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white border-2 border-[#1B4332] text-sm md:text-base font-round">교실로 들어가기 <Icon name="ArrowRight" size={15} /></div>
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- 프레젠테이션 모달 ---------------- */
+function PresentationModal({ item, section, revealed, onToggle, onReset, onRevealAll, onClose }) {
+  const boxRef = useRef(null);
+  const blobUrl = useMemo(() => (item.pdf && item.pdf.dataUrl ? dataUrlToBlobUrl(item.pdf.dataUrl) : null), [item.pdf]);
+  useEffect(() => () => { if (blobUrl) URL.revokeObjectURL(blobUrl); }, [blobUrl]);
+  useEffect(() => {
+    const h = (e) => { if (e.key === 'Escape' && !document.fullscreenElement) onClose(); };
+    window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h);
+  }, [onClose]);
+  const t = TYPES[item.type] || TYPES.text;
+  const url = normalizeUrl(item.url);
+  const embed = item.type === 'video' && url ? toEmbedUrl(url) : null;
+  const nBlanks = countBlanks(item.body);
+  const fullscreen = () => { const el = boxRef.current; if (!document.fullscreenElement) el && el.requestFullscreen && el.requestFullscreen(); else document.exitFullscreen(); };
+
+  return (
+    <div className="fixed inset-0 z-50 modal-bg flex items-center justify-center p-3 md:p-6" onClick={onClose}>
+      <div ref={boxRef} onClick={e => e.stopPropagation()}
+        className="fade-in w-full max-w-6xl max-h-[94vh] bg-[#FFFDF3] rounded-3xl retro flex flex-col overflow-hidden" style={{ boxShadow: '8px 8px 0 #1B4332' }}>
+        <div className="flex items-center gap-3 px-5 py-3 border-b-[2.5px] border-[#1B4332]" style={{ background: section.color }}>
+          <span className="px-3 py-1 rounded-full bg-white retro-sm text-sm font-noto font-bold whitespace-nowrap">{section.no}. {section.name}</span>
+          <span className="hidden sm:inline-flex items-center gap-1 px-3 py-1 rounded-full retro-sm text-sm font-noto" style={{ background: t.bg }}><Icon name={t.icon} size={15} />{t.label}</span>
+          <div className="flex-1" />
+          <button onClick={fullscreen} className="retro-btn-sm rounded-lg bg-white p-2" title="전체 화면"><Icon name="Maximize2" /></button>
+          <button onClick={onClose} className="retro-btn-sm rounded-lg bg-white p-2" title="닫기 (Esc)"><Icon name="X" /></button>
+        </div>
+
+        <div className="flex-1 overflow-y-auto scroll-thin px-5 md:px-12 py-7 space-y-6">
+          <h2 className="text-3xl md:text-5xl text-center font-noto font-black leading-snug">{item.title || '제목 없는 자료'}</h2>
+          {item.desc && (
+            <div className="mx-auto max-w-4xl text-center text-lg md:text-2xl bg-white rounded-2xl retro-sm px-5 py-4">
+              📢 {item.desc}
+            </div>
+          )}
+
+          {item.body && (
+            <div className="relative mx-auto max-w-5xl bg-white rounded-2xl retro px-6 md:px-10 py-8 text-xl md:text-3xl">
+              <div className="washi" />
+              <RichText text={item.body} itemId={item.id} revealed={revealed} onToggle={onToggle} big />
+            </div>
+          )}
+
+          {embed && (
+            <div className="mx-auto max-w-4xl rounded-2xl retro overflow-hidden bg-black aspect-video">
+              <iframe src={embed} className="w-full h-full" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen title={item.title} />
+            </div>
+          )}
+
+          {item.type === 'pdf' && (blobUrl ? (
+            <div className="mx-auto max-w-5xl space-y-3">
+              <div className="rounded-2xl retro overflow-hidden bg-white h-[65vh]">
+                <iframe src={blobUrl} className="w-full h-full" title={item.pdf.name} />
+              </div>
+              <div className="text-center">
+                <button onClick={() => saveFile(/\.pdf$/i.test(item.pdf.name || '') ? item.pdf.name : (item.pdf.name || 'worksheet') + '.pdf', dataUrlToBlob(item.pdf.dataUrl))}
+                  className="retro-btn inline-flex items-center gap-2 rounded-xl bg-[#B7E4A0] px-5 py-3 font-noto font-bold">
+                  <Icon name="Download" /> {item.pdf.name} 다운로드
+                </button>
+              </div>
+            </div>
+          ) : (
+            <div className="mx-auto max-w-xl text-center rounded-2xl border-[2.5px] border-dashed border-[#1B4332] px-6 py-10 text-lg">📄 아직 업로드된 PDF가 없어요.<br /><span className="text-base opacity-70">교사 편집 모드에서 학습지를 올려 주세요.</span></div>
+          ))}
+
+          {(item.type === 'video' || item.type === 'link') && (
+            url ? (
+              <div className="text-center">
+                <a href={url} target="_blank" rel="noopener noreferrer" className="retro-btn inline-flex items-center gap-2 rounded-xl bg-[#FFE66D] px-6 py-4 text-lg md:text-xl font-noto font-bold">
+                  <Icon name="ExternalLink" size={22} /> {item.type === 'video' ? '영상 사이트에서 열기' : '사이트 바로 열기'}
+                </a>
+                <div className="mt-2 text-sm opacity-60 break-all">{url}</div>
+              </div>
+            ) : (
+              <div className="mx-auto max-w-xl text-center rounded-2xl border-[2.5px] border-dashed border-[#1B4332] px-6 py-8 text-lg">🔗 연결된 링크가 없어요. 교사 편집 모드에서 등록해 주세요.</div>
+            )
+          )}
+        </div>
+
+        {nBlanks > 0 && (
+          <div className="flex flex-wrap items-center justify-center gap-3 px-5 py-3 border-t-[2.5px] border-[#1B4332] bg-[#E8F5E2]">
+            <span className="text-base">물음표 박스 <b>{nBlanks}</b>개</span>
+            <button onClick={onRevealAll} className="retro-btn-sm rounded-lg bg-[#FFE66D] px-4 py-2 font-noto font-bold inline-flex items-center gap-1"><Icon name="Eye" /> 모두 공개</button>
+            <button onClick={onReset} className="retro-btn-sm rounded-lg bg-[#B7E4A0] px-4 py-2 font-noto font-bold inline-flex items-center gap-1"><Icon name="RotateCcw" /> 모두 물음표로 초기화</button>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- 자료 편집기 ---------------- */
+function ItemEditor({ initial, section, onSave, onClose, notify }) {
+  const [f, setF] = useState(() => ({ ...initial }));
+  const [busy, setBusy] = useState(false);
+  const fileRef = useRef(null);
+  const set = (k, v) => setF(p => ({ ...p, [k]: v }));
+
+  const onFile = async (file) => {
+    if (!file) return;
+    if (file.type !== 'application/pdf' && !/\.pdf$/i.test(file.name)) { notify('PDF 파일만 올릴 수 있어요.'); return; }
+    if (file.size > 8 * 1024 * 1024) { notify('8MB 이하의 PDF를 올려 주세요.'); return; }
+    setBusy(true);
+    try {
+      const dataUrl = await new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); });
+      const buf = await file.arrayBuffer();
+      let text = '';
+      try { text = await extractPdfText(buf); } catch (e) { text = ''; }
+      setF(p => {
+        const next = { ...p, pdf: { name: file.name, size: file.size, dataUrl }, title: p.title || file.name.replace(/\.pdf$/i, '') };
+        const hasMarks = /\[\[[\s\S]+?\]\]/.test(text);
+        if (text && (hasMarks || section.key === 's2')) {
+          const excerpt = text.length > 4000 ? text.slice(0, 4000) + '…' : text;
+          next.body = (p.body ? p.body + '\n\n' : '') + excerpt;
+          notify(hasMarks ? `PDF에서 물음표 박스 ${countBlanks(excerpt)}개를 찾았어요!` : 'PDF 글을 불러왔어요. 핵심 단어를 [[ ]]로 감싸 물음표로 만들어 보세요.');
+        }
+        return next;
+      });
+      if (file.size > 2.5 * 1024 * 1024) notify('큰 PDF는 브라우저 저장 공간을 초과할 수 있어요. [HTML 공유 저장]으로 보관하세요.');
+    } catch (e) { notify('PDF를 읽지 못했어요.'); }
+    setBusy(false);
+  };
+
+  const wrapSelection = () => {
+    const ta = document.getElementById('body-input'); if (!ta) return;
+    const { selectionStart: a, selectionEnd: b, value } = ta;
+    if (a === b) { notify('물음표로 만들 단어를 먼저 드래그해서 선택하세요.'); return; }
+    set('body', value.slice(0, a) + '[[' + value.slice(a, b) + ']]' + value.slice(b));
+  };
+
+  const input = 'w-full rounded-xl border-[2.5px] border-[#1B4332] bg-white px-3 py-2 outline-none focus:bg-[#F7FFF2]';
+  return (
+    <div className="fixed inset-0 z-50 modal-bg flex items-center justify-center p-3" onClick={onClose}>
+      <div onClick={e => e.stopPropagation()} className="fade-in w-full max-w-2xl max-h-[94vh] overflow-y-auto scroll-thin bg-[#FFFDF3] rounded-3xl retro p-6 space-y-4">
+        <div className="text-center">
+          <div className="text-sm opacity-70">{section.no}. {section.name}</div>
+          <h3 className="text-2xl font-noto font-black">{initial.__new ? '새 수업 자료 추가' : '수업 자료 수정'}</h3>
+        </div>
+        <div>
+          <label className="font-noto font-bold text-sm">자료 종류</label>
+          <div className="mt-1 grid grid-cols-2 sm:grid-cols-4 gap-2">
+            {Object.entries(TYPES).map(([k, t]) => (
+              <button key={k} onClick={() => set('type', k)} className={'retro-btn-sm rounded-xl px-2 py-2 inline-flex items-center justify-center gap-1 font-noto text-sm ' + (f.type === k ? 'tab-active' : '')} style={{ background: f.type === k ? undefined : t.bg }}>
+                <Icon name={t.icon} size={16} />{t.label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div>
+          <label className="font-noto font-bold text-sm">제목</label>
+          <input className={input} value={f.title} onChange={e => set('title', e.target.value)} placeholder="예) 동백꽃 장면 분석" />
+        </div>
+        <div>
+          <label className="font-noto font-bold text-sm">수업 안내 문구</label>
+          <input className={input} value={f.desc} onChange={e => set('desc', e.target.value)} placeholder="학생들에게 보여 줄 활동 안내" />
+        </div>
+        {(f.type === 'video' || f.type === 'link') && (
+          <div>
+            <label className="font-noto font-bold text-sm">{f.type === 'video' ? '영상 링크 (유튜브·비메오는 화면에 바로 재생)' : '웹 링크 (패들렛·구글 폼·카훗 등)'}</label>
+            <input className={input} value={f.url} onChange={e => set('url', e.target.value)} placeholder="https://" />
+          </div>
+        )}
+        {f.type === 'pdf' && (
+          <div>
+            <label className="font-noto font-bold text-sm">학습지 PDF</label>
+            <div className="mt-1 flex flex-wrap items-center gap-2">
+              <button onClick={() => fileRef.current && fileRef.current.click()} disabled={busy} className="retro-btn-sm rounded-xl bg-[#B7E4A0] px-4 py-2 font-noto font-bold inline-flex items-center gap-1">
+                <Icon name="Upload" /> {busy ? '읽는 중…' : (f.pdf ? 'PDF 바꾸기' : 'PDF 올리기')}
+              </button>
+              {f.pdf && <span className="text-sm">📄 {f.pdf.name} ({Math.round(f.pdf.size / 1024)}KB)</span>}
+              {f.pdf && <button onClick={() => set('pdf', null)} className="text-sm underline">삭제</button>}
+              <input ref={fileRef} type="file" accept="application/pdf,.pdf" className="hidden" onChange={e => { onFile(e.target.files[0]); e.target.value = ''; }} />
+            </div>
+            <p className="mt-1 text-xs opacity-70">{section.key === 's2' ? '개념 쏙쏙 단계: PDF 글을 불러와 아래 학습지 칸에 넣어 줘요.' : 'PDF 속 [[단어]] 표시가 있으면 학습지 칸으로 불러와요.'}</p>
+          </div>
+        )}
+        <div>
+          <div className="flex items-end justify-between gap-2">
+            <label className="font-noto font-bold text-sm">학습지 내용 <span className="font-normal opacity-70">— <code className="bg-[#B7E4A0] px-1 rounded">[[핵심단어]]</code>는 물음표 박스로 바뀌어요</span></label>
+            <button onClick={wrapSelection} className="retro-btn-sm rounded-lg bg-[#B7E4A0] px-2 py-1 text-xs font-noto font-bold whitespace-nowrap">선택 → [[ ]]</button>
+          </div>
+          <textarea id="body-input" rows={8} className={input + ' mt-1 leading-relaxed'} value={f.body} onChange={e => set('body', e.target.value)}
+            placeholder={'예) 「동백꽃」은 [[1인칭 주인공]] 시점으로 서술된다.'} />
+          {f.body && <div className="mt-2 rounded-xl bg-white retro-sm p-3 text-sm"><div className="text-xs opacity-60 mb-1">미리 보기</div><RichText text={f.body} itemId="preview" revealed={{}} onToggle={() => {}} /></div>}
+        </div>
+        <div className="flex justify-center gap-3 pt-2">
+          <button onClick={onClose} className="retro-btn rounded-xl bg-white px-6 py-2.5 font-noto font-bold">취소</button>
+          <button disabled={busy} onClick={() => { if (!f.title.trim() && !f.body.trim() && !f.pdf && !f.url) { notify('제목이나 내용을 입력해 주세요.'); return; } const { __new, ...clean } = f; onSave(clean); }}
+            className="retro-btn rounded-xl bg-[#B7E4A0] px-6 py-2.5 font-noto font-bold inline-flex items-center gap-1"><Icon name="Check" /> 저장</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function UnitEditor({ unit, no, onSave, onClose }) {
+  const [title, setTitle] = useState(unit.title);
+  const [works, setWorks] = useState(unit.works);
+  const input = 'w-full rounded-xl border-[2.5px] border-[#1B4332] bg-white px-3 py-2 outline-none';
+  return (
+    <div className="fixed inset-0 z-50 modal-bg flex items-center justify-center p-3" onClick={onClose}>
+      <div onClick={e => e.stopPropagation()} className="fade-in w-full max-w-md bg-[#FFFDF3] rounded-3xl retro p-6 space-y-4">
+        <h3 className="text-2xl text-center font-noto font-black">{no}단원 정보 수정</h3>
+        <div><label className="font-noto font-bold text-sm">단원명</label><input className={input} value={title} onChange={e => setTitle(e.target.value)} /></div>
+        <div><label className="font-noto font-bold text-sm">제재 (작품명)</label><input className={input} value={works} onChange={e => setWorks(e.target.value)} placeholder="예) 엄마 걱정 · 동백꽃" /></div>
+        <div className="flex justify-center gap-3">
+          <button onClick={onClose} className="retro-btn rounded-xl bg-white px-6 py-2 font-noto font-bold">취소</button>
+          <button onClick={() => onSave({ title, works })} className="retro-btn rounded-xl bg-[#B7E4A0] px-6 py-2 font-noto font-bold">저장</button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- 자료 카드 ---------------- */
+function ItemCard({ item, idx, total, deleting, editMode, revealed, onToggle, onOpen, onEdit, onDelete, onMove }) {
+  const t = TYPES[item.type] || TYPES.text;
+  const n = countBlanks(item.body);
+  return (
+    <div onClick={onOpen} className="retro-btn rounded-2xl bg-[#FFFDF3] overflow-hidden flex flex-col fade-in group" role="button" tabIndex={0}
+      onKeyDown={e => { if (e.key === 'Enter') onOpen(); }}>
+      <div className="flex items-center gap-2 px-4 py-2 border-b-2 border-[#1B4332]" style={{ background: t.bg }}>
+        <span className="inline-flex items-center gap-1 text-sm font-noto font-bold"><Icon name={t.icon} size={16} />{t.label}</span>
+        {n > 0 && <span className="text-xs px-2 py-0.5 rounded-full bg-[#B7E4A0] border-2 border-[#1B4332] font-noto font-bold">? × {n}</span>}
+        <div className="flex-1" />
+        {editMode ? (
+          <div className="flex gap-1" onClick={e => e.stopPropagation()}>
+            <button disabled={idx === 0} onClick={() => onMove(-1)} className="retro-btn-sm rounded-md bg-white p-1" title="위로"><Icon name="ChevronUp" size={16} /></button>
+            <button disabled={idx === total - 1} onClick={() => onMove(1)} className="retro-btn-sm rounded-md bg-white p-1" title="아래로"><Icon name="ChevronDown" size={16} /></button>
+            <button onClick={onEdit} className="retro-btn-sm rounded-md bg-[#FFE66D] p-1" title="수정"><Icon name="Pencil" size={16} /></button>
+            <button onClick={onDelete} className={'retro-btn-sm rounded-md p-1 ' + (deleting ? 'bg-[#E63946] text-white px-2 text-xs font-noto font-bold' : 'bg-[#FFB4A2]')} title="삭제">{deleting ? '삭제?' : <Icon name="Trash2" size={16} />}</button>
+          </div>
+        ) : (
+          <span className="text-xs opacity-60 group-hover:opacity-100 inline-flex items-center gap-1"><Icon name="Maximize2" size={14} />크게 보기</span>
+        )}
+      </div>
+      <div className="p-4 flex-1 flex flex-col gap-2">
+        <h4 className="text-xl font-noto font-black text-center leading-snug">{item.title || '제목 없는 자료'}</h4>
+        {item.desc && <p className="text-center text-[15px] opacity-80">{item.desc}</p>}
+        {item.body && (
+          <div className="clamp-body mt-1 rounded-xl bg-white border-2 border-dashed border-[#95D5B2] px-3 py-2 text-[15px]">
+            <RichText text={item.body} itemId={item.id} revealed={revealed} onToggle={onToggle} />
+          </div>
+        )}
+        <div className="mt-auto pt-1 flex flex-wrap justify-center gap-2 text-xs">
+          {item.url && <span className="px-2 py-0.5 rounded-full bg-[#E2ECFF] border-2 border-[#1B4332] inline-flex items-center gap-1"><Icon name="Link" size={12} />링크 연결됨</span>}
+          {item.pdf && <span className="px-2 py-0.5 rounded-full bg-[#D8F3DC] border-2 border-[#1B4332] inline-flex items-center gap-1"><Icon name="FileText" size={12} />{item.pdf.name}</span>}
+          {(item.type === 'video' || item.type === 'link') && !item.url && <span className="px-2 py-0.5 rounded-full bg-white border-2 border-dashed border-[#1B4332]">링크 미등록</span>}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ---------------- 앱 ---------------- */
+function App() {
+  const [data, setData] = useState(loadInitial);
+  const [view, setView] = useState('cover');
+  const [semester, setSemester] = useState('1');
+  const [unitIdx, setUnitIdx] = useState({ '1': 0, '2': 0 });
+  const [sectionKey, setSectionKey] = useState('s1');
+  const [editMode, setEditMode] = useState(false);
+  const [revealed, setRevealed] = useState({});
+  const [modalId, setModalId] = useState(null);
+  const [editor, setEditor] = useState(null);
+  const [unitEditor, setUnitEditor] = useState(null);
+  const [toast, setToast] = useState(null);
+  const toastTimer = useRef(null);
+
+  const notify = useCallback((msg) => {
+    setToast(msg); clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setToast(null), 2800);
+  }, []);
+
+  // localStorage 자동 저장
+  const firstRun = useRef(true);
+  useEffect(() => {
+    if (firstRun.current) { firstRun.current = false; return; }
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); }
+    catch (e) { notify('⚠️ 브라우저 저장 공간이 부족해요. [HTML 공유 저장]으로 파일을 보관하세요.'); }
+  }, [data]);
+
+  const ui = unitIdx[semester];
+  const units = data.semesters[semester].units;
+  const unit = units[ui];
+  const section = SECTIONS.find(s => s.key === sectionKey);
+  const items = unit.sections[sectionKey] || [];
+
+  const mutateUnit = (fn) => setData(d => {
+    const sem = d.semesters[semester]; const us = [...sem.units];
+    us[ui] = fn({ ...us[ui], sections: { ...us[ui].sections } });
+    return { ...d, savedAt: Date.now(), semesters: { ...d.semesters, [semester]: { ...sem, units: us } } };
+  });
+  const mutateItems = (fn) => mutateUnit(u => { u.sections[sectionKey] = fn([...(u.sections[sectionKey] || [])]); return u; });
+
+  const toggle = (key) => setRevealed(r => ({ ...r, [key]: !r[key] }));
+  const resetItem = (id) => setRevealed(r => { const n = { ...r }; Object.keys(n).forEach(k => { if (k.startsWith(id + ':')) delete n[k]; }); return n; });
+  const revealItem = (item) => setRevealed(r => { const n = { ...r }; for (let i = 0; i < countBlanks(item.body); i++) n[item.id + ':' + i] = true; return n; });
+  const resetSection = () => { items.forEach(it => resetItem(it.id)); notify('이 단계의 물음표를 모두 가렸어요.'); };
+
+  const saveItem = (item) => {
+    mutateItems(list => {
+      const i = list.findIndex(x => x.id === item.id);
+      if (i >= 0) list[i] = item; else list.push(item);
+      return list;
+    });
+    setEditor(null); notify('자료를 저장했어요 ✅');
+  };
+  const [pendingDel, setPendingDel] = useState(null);
+  const deleteItem = (item) => {
+    if (pendingDel !== item.id) { setPendingDel(item.id); notify('삭제하려면 휴지통을 한 번 더 누르세요.'); setTimeout(() => setPendingDel(p => (p === item.id ? null : p)), 3500); return; }
+    setPendingDel(null); mutateItems(list => list.filter(x => x.id !== item.id)); notify('삭제했어요.');
+  };
+  const moveItem = (i, dir) => mutateItems(list => { const j = i + dir; if (j < 0 || j >= list.length) return list; [list[i], list[j]] = [list[j], list[i]]; return list; });
+
+  const enter = (s) => { setSemester(s); setView('class'); setSectionKey('s1'); window.scrollTo(0, 0); };
+  const modalItem = modalId && items.find(x => x.id === modalId);
+
+  if (view === 'cover') return <Cover onEnter={enter} />;
+
+  return (
+    <div className="min-h-screen pb-16">
+      {/* 상단 고정 헤더 */}
+      <header className="sticky top-0 z-40 bg-[#FFFDF3] border-b-[2.5px] border-[#1B4332]" style={{ boxShadow: '0 4px 0 #1B4332' }}>
+        <div className="max-w-7xl mx-auto px-3 md:px-6 py-3 flex flex-wrap items-center gap-3">
+          <button onClick={() => { setView('cover'); setModalId(null); }} className="retro-btn-sm rounded-xl bg-white px-3 py-2 font-noto font-bold inline-flex items-center gap-1 text-sm">
+            <Icon name="ArrowLeft" size={16} /> 표지로
+          </button>
+          <div className="font-round text-lg md:text-2xl leading-tight inline-flex items-center gap-2"><span className="w-8 h-8 rounded-full bg-[#B7E4A0] border-2 border-[#1B4332] inline-flex items-center justify-center"><Icon name="Sprout" size={17} /></span>영은쌤의 말랑말랑 국어 교실</div>
+          <div className="flex-1" />
+          <div className="flex items-center rounded-xl retro-sm overflow-hidden bg-white">
+            {['1', '2'].map(s => (
+              <button key={s} onClick={() => { setSemester(s); setModalId(null); }} className={'px-3 py-2 text-sm font-noto font-bold transition-colors ' + (semester === s ? 'tab-active' : 'hover:bg-[#E8F5E2]')}>{s}학기</button>
+            ))}
+          </div>
+          <button onClick={() => { setEditMode(m => !m); notify(editMode ? '수업 보기 모드로 바꿨어요.' : '교사 편집 모드가 켜졌어요 ✏️'); }}
+            className={'retro-btn-sm rounded-xl px-3 py-2 text-sm font-noto font-bold inline-flex items-center gap-1 ' + (editMode ? 'bg-[#FFE66D]' : 'bg-[#B7E4A0]')}>
+            <Icon name={editMode ? 'PenLine' : 'Eye'} size={16} /> {editMode ? '교사 편집 모드 ON' : '수업 보기 모드'}
+          </button>
+          <button onClick={async () => {
+              const r = await exportHtml(data);
+              if (r === 'ok') notify('현재 수업 데이터가 담긴 HTML을 저장했어요 💾');
+              else if (r === 'declined') notify('저장을 취소했어요.');
+              else if (r === 'copied') notify('이 미리보기 창에선 다운로드가 막혀요. 대신 HTML 코드를 클립보드에 복사했어요 📋 (메모장에 붙여 넣고 .html로 저장)');
+              else notify('이 창에서는 저장이 막혀 있어요. index.html 파일을 브라우저로 열어 저장해 주세요.');
+            }}
+            className="retro-btn-sm rounded-xl bg-[#1B4332] text-white px-3 py-2 text-sm font-noto font-bold inline-flex items-center gap-1">
+            <Icon name="Download" size={16} /> HTML 공유 저장
+          </button>
+        </div>
+      </header>
+
+      <main className="max-w-7xl mx-auto px-3 md:px-6 pt-8 space-y-8">
+        {/* 단원 선택 */}
+        <section>
+          <h2 className="text-center text-2xl md:text-3xl font-noto font-black mb-5">
+            <span className="inline-block px-5 py-1 rounded-full bg-[#B7E4A0] retro-sm">{semester}학기 단원 선택</span>
+          </h2>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
+            {units.map((u, i) => {
+              const active = i === ui;
+              const count = SECTIONS.reduce((a, s) => a + (u.sections[s.key] || []).length, 0);
+              return (
+                <div key={u.id} onClick={() => { setUnitIdx(p => ({ ...p, [semester]: i })); setSectionKey('s1'); }}
+                  className={'retro-btn relative rounded-2xl p-4 md:p-5 text-center ' + (active ? 'bg-[#B7E4A0]' : 'bg-[#FFFDF3]')}
+                  style={active ? { transform: 'translate(-2px,-2px)', boxShadow: '6px 6px 0 #1B4332' } : null}>
+                  {active && <div className="washi" />}
+                  <div className="inline-block px-3.5 py-0.5 rounded-full bg-white border-2 border-[#1B4332] text-base font-noto font-bold">{i + 1}단원</div>
+                  <div className="mt-3 text-xl md:text-[1.6rem] font-noto font-black leading-snug text-center">{u.title}</div>
+                  <div className="mt-2 text-[15px] md:text-base opacity-80 text-center">{u.works ? `「${u.works.split(/\s*[·,]\s*/).join('」 · 「')}」` : ''}</div>
+                  <div className="mt-3 text-xs opacity-60">수업 자료 {count}개</div>
+                  {editMode && (
+                    <button onClick={e => { e.stopPropagation(); setUnitEditor(i); }} className="retro-btn-sm absolute top-2 right-2 rounded-md bg-[#FFE66D] p-1" title="단원 정보 수정"><Icon name="Pencil" size={14} /></button>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* 5단계 탭 */}
+        <section className="bg-[#FFFDF3]/80 rounded-3xl retro p-4 md:p-6">
+          <div className="text-center mb-5">
+            <div className="text-sm opacity-70">{semester}학기 {ui + 1}단원</div>
+            <h2 className="text-3xl md:text-[2.4rem] leading-tight font-noto font-black text-center">{unit.title}</h2>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+            {SECTIONS.map(s => {
+              const active = s.key === sectionKey; const c = (unit.sections[s.key] || []).length;
+              return (
+                <button key={s.key} onClick={() => setSectionKey(s.key)}
+                  className={'retro-btn-sm rounded-2xl px-2 py-3 text-center ' + (active ? 'tab-active' : '')} style={{ background: active ? undefined : s.color }}>
+                  <div className="flex justify-center"><Icon name={s.icon} size={26} /></div>
+                  <div className="mt-1 text-lg md:text-[1.4rem] font-noto text-center inline-flex items-center justify-center gap-1.5"><span className={'num-dot text-sm ' + (active ? 'text-[#1B4332]' : '')}>{s.no}</span>{s.name}</div>
+                  <div className={'text-[13px] md:text-sm text-center ' + (active ? 'opacity-90' : 'opacity-70')}>{s.desc}</div>
+                  <div className="text-xs mt-1 opacity-70">자료 {c}개</div>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="mt-7 rounded-2xl p-4 md:p-6 border-[2.5px] border-[#1B4332]" style={{ background: section.color }}>
+            <div className="text-center">
+              <h3 className="text-3xl md:text-[2.6rem] leading-tight font-noto font-black text-center inline-flex items-center gap-2"><Icon name={section.icon} size={34} />{section.no}. {section.name}</h3>
+              <p className="text-center opacity-80 mt-1 text-base md:text-lg">{section.desc}</p>
+            </div>
+            <div className="mt-4 flex flex-wrap justify-center gap-3">
+              {editMode && (
+                <button onClick={() => setEditor({ __new: true, ...mk(sectionKey === 's2' ? 'pdf' : 'text', '', '') })}
+                  className="retro-btn rounded-xl bg-[#FFE66D] px-4 py-2 font-noto font-bold inline-flex items-center gap-1"><Icon name="Plus" /> 자료 추가</button>
+              )}
+              {items.some(it => countBlanks(it.body) > 0) && (
+                <button onClick={resetSection} className="retro-btn rounded-xl bg-white px-4 py-2 font-noto font-bold inline-flex items-center gap-1"><Icon name="RotateCcw" /> 모두 물음표로 초기화</button>
+              )}
+            </div>
+
+            {items.length === 0 ? (
+              <div className="mt-6 text-center rounded-2xl border-[2.5px] border-dashed border-[#1B4332] bg-white/70 py-12 px-4">
+                <div className="text-4xl">🌱</div>
+                <p className="mt-2 text-lg">아직 등록된 수업 자료가 없어요.</p>
+                <p className="text-sm opacity-70">{editMode ? '[자료 추가] 버튼으로 영상·링크·PDF 학습지를 올려 보세요.' : '오른쪽 위 [수업 보기 모드]를 눌러 교사 편집 모드를 켜 보세요.'}</p>
+              </div>
+            ) : (
+              <div className="mt-6 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+                {items.map((it, i) => (
+                  <ItemCard key={it.id} item={it} idx={i} total={items.length} editMode={editMode} revealed={revealed}
+                    onToggle={toggle} onOpen={() => setModalId(it.id)} onEdit={() => setEditor({ ...it })}
+                    onDelete={() => deleteItem(it)} deleting={pendingDel === it.id} onMove={(d) => moveItem(i, d)} />
+                ))}
+              </div>
+            )}
+            <p className="mt-5 text-center text-sm opacity-70">💡 학습지 속 연두색 <b>?</b> 박스를 누르면 정답이 나타나고, 다시 누르면 가려져요.</p>
+          </div>
+        </section>
+      </main>
+      <footer className="mt-12 text-center text-sm opacity-70">
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#FFFDF3] retro-sm font-round"><Icon name="Heart" size={14} /> 영은쌤의 말랑말랑 국어 교실 · 오늘도 한 뼘 자라는 우리 반</div>
+      </footer>
+
+      {modalItem && (
+        <PresentationModal item={modalItem} section={section} revealed={revealed} onToggle={toggle}
+          onReset={() => resetItem(modalItem.id)} onRevealAll={() => revealItem(modalItem)} onClose={() => setModalId(null)} />
+      )}
+      {editor && <ItemEditor initial={editor} section={section} onSave={saveItem} onClose={() => setEditor(null)} notify={notify} />}
+      {unitEditor !== null && (
+        <UnitEditor unit={units[unitEditor]} no={unitEditor + 1} onClose={() => setUnitEditor(null)}
+          onSave={(v) => { setData(d => { const sem = d.semesters[semester]; const us = [...sem.units]; us[unitEditor] = { ...us[unitEditor], ...v }; return { ...d, savedAt: Date.now(), semesters: { ...d.semesters, [semester]: { ...sem, units: us } } }; }); setUnitEditor(null); notify('단원 정보를 저장했어요.'); }} />
+      )}
+      {toast && (
+        <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] fade-in px-5 py-3 rounded-2xl bg-[#1B4332] text-white font-noto text-sm md:text-base border-[2.5px] border-[#1B4332]" style={{ boxShadow: '4px 4px 0 #95D5B2' }}>{toast}</div>
+      )}
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+
+<!-- 공유 저장용 원본 템플릿 캡처 (반드시 body 맨 끝에 둡니다) -->
+<script>
+(function () {
+  var clone = document.documentElement.cloneNode(true);
+  clone.querySelectorAll('style:not([data-keep])').forEach(function (s) { s.parentNode.removeChild(s); });
+  var root = clone.querySelector('#root');
+  if (root) root.innerHTML = '<div id="boot">📒 말랑말랑 국어 교실을 여는 중…</div>';
+  window.__APP_TEMPLATE__ = '<!DOCTYPE html>\n' + clone.outerHTML;
+})();
+</script></body></html>
